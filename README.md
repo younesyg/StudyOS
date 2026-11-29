@@ -2,6 +2,8 @@
 
 <img src="assets/studyos-banner.svg" alt="StudyOS — Plan Smarter. Study Better." width="100%"/>
 
+<img src="assets/studyos-logo.svg" alt="StudyOS app icon" width="120"/>
+
 # StudyOS Android
 
 **Smart study planning · Focus sessions · Academic productivity**
