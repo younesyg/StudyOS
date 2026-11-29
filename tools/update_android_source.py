@@ -175,7 +175,7 @@ changelog_path.write_text(changelog, encoding='utf-8')
 # 6) Enable the system file picker for the existing JSON backup restore input.
 activity_path = ROOT / 'app/src/main/java/com/studyos/local/MainActivity.java'
 activity = activity_path.read_text(encoding='utf-8')
-activity = activity.replace('import android.webkit.WebViewClient;\n', 'import android.webkit.WebViewClient;\nimport android.webkit.WebChromeClient;\nimport android.webkit.ValueCallback;\n')
+activity = activity.replace('import android.webkit.WebView;\n', 'import android.webkit.WebView;\nimport android.webkit.WebChromeClient;\nimport android.webkit.ValueCallback;\n')
 activity = activity.replace('    private WebView webView;\n', '    private WebView webView;\n    private ValueCallback<Uri[]> fileChooserCallback;\n    private static final int FILE_CHOOSER_REQUEST_CODE = 2101;\n')
 needle = '        webView.setWebViewClient(new WebViewClientCompat() {'
 if needle not in activity:
