@@ -13,14 +13,14 @@ jobs:
       - name: Check signing secrets
         shell: bash
         env:
-          KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
-          KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
-          STORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
-          KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+          KEYSTORE_B64: \${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          KEY_ALIAS: \${{ secrets.ANDROID_KEY_ALIAS }}
+          STORE_PASSWORD: \${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          KEY_PASSWORD: \${{ secrets.ANDROID_KEY_PASSWORD }}
         run: |
           for name in KEYSTORE_B64 KEY_ALIAS STORE_PASSWORD KEY_PASSWORD; do
-            if [ -z "${!name}" ]; then
-              echo "::error::Missing GitHub Actions secret: ANDROID_* signing secrets are not configured."
+            if [ -z "\${!name}" ]; then
+              echo "::error::Missing signing secret: check the four ANDROID_* repository secrets."
               exit 1
             fi
           done
@@ -48,10 +48,15 @@ jobs:
       - name: Install Android SDK components
         run: sdkmanager "platforms;android-35" "build-tools;35.0.0"
 
+      - name: Setup Gradle 8.9
+        uses: gradle/gradle-build-action@v3
+        with:
+          gradle-version: '8.9'
+
       - name: Locate Android project
         shell: bash
         run: |
-          PROJECT_FILE=$(find "$GITHUB_WORKSPACE/source" \\( -name build.gradle -o -name build.gradle.kts \\) -print -quit)
+          PROJECT_FILE=$(find "$GITHUB_WORKSPACE/source" -type f \( -name build.gradle -o -name build.gradle.kts \) -print -quit)
           if [ -z "$PROJECT_FILE" ]; then
             echo "::error::Android Gradle project not found in source ZIP"
             exit 1
@@ -60,7 +65,7 @@ jobs:
           echo "PROJECT_DIR=$PROJECT_DIR" >> "$GITHUB_ENV"
           echo "Found Android project: $PROJECT_DIR"
 
-      - name: Build unsigned Release APK
+      - name: Build Release APK
         shell: bash
         run: |
           cd "$PROJECT_DIR"
@@ -69,10 +74,10 @@ jobs:
       - name: Align and sign APK
         shell: bash
         env:
-          KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
-          KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
-          STORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
-          KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+          KEYSTORE_B64: \${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          KEY_ALIAS: \${{ secrets.ANDROID_KEY_ALIAS }}
+          STORE_PASSWORD: \${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          KEY_PASSWORD: \${{ secrets.ANDROID_KEY_PASSWORD }}
         run: |
           set -euo pipefail
           APK=$(find "$PROJECT_DIR" -type f -path "*/build/outputs/apk/release/*.apk" ! -name "*-androidTest*.apk" -print -quit)
@@ -86,13 +91,7 @@ jobs:
           "$BUILD_TOOLS/zipalign" -p -f 4 "$APK" "$RUNNER_TEMP/StudyOS-aligned.apk"
 
           mkdir -p "$GITHUB_WORKSPACE/apk-output"
-          "$BUILD_TOOLS/apksigner" sign \\
-            --ks "$RUNNER_TEMP/studyos-release.jks" \\
-            --ks-key-alias "$KEY_ALIAS" \\
-            --ks-pass env:STORE_PASSWORD \\
-            --key-pass env:KEY_PASSWORD \\
-            --out "$GITHUB_WORKSPACE/apk-output/StudyOS-Release-Signed.apk" \\
-            "$RUNNER_TEMP/StudyOS-aligned.apk"
+          "$BUILD_TOOLS/apksigner" sign --ks "$RUNNER_TEMP/studyos-release.jks" --ks-key-alias "$KEY_ALIAS" --ks-pass env:STORE_PASSWORD --key-pass env:KEY_PASSWORD --out "$GITHUB_WORKSPACE/apk-output/StudyOS-Release-Signed.apk" "$RUNNER_TEMP/StudyOS-aligned.apk"
 
           "$BUILD_TOOLS/apksigner" verify --verbose --print-certs "$GITHUB_WORKSPACE/apk-output/StudyOS-Release-Signed.apk"
           rm -f "$RUNNER_TEMP/studyos-release.jks"
