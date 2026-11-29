@@ -16,6 +16,11 @@ An Android companion for StudyOS, designed to help students organize study time 
 
 ---
 
+## Project documentation
+
+- [Changelog](CHANGELOG.md)
+- [Contributing guidelines](CONTRIBUTING.md)
+
 ## Overview
 
 StudyOS brings study planning and productivity tools into an Android app experience. The Android project is currently distributed as a source ZIP, with GitHub Actions configured to build a debug APK.
