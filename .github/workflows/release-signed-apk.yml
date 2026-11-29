@@ -10,27 +10,30 @@ jobs:
   build-release:
     runs-on: ubuntu-latest
     steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
       - name: Check signing secrets
         shell: bash
         env:
-          KEYSTORE_B64: \${{ secrets.ANDROID_KEYSTORE_BASE64 }}
-          KEY_ALIAS: \${{ secrets.ANDROID_KEY_ALIAS }}
-          STORE_PASSWORD: \${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
-          KEY_PASSWORD: \${{ secrets.ANDROID_KEY_PASSWORD }}
+          KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          STORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
         run: |
+          set -euo pipefail
           for name in KEYSTORE_B64 KEY_ALIAS STORE_PASSWORD KEY_PASSWORD; do
-            if [ -z "\${!name}" ]; then
-              echo "::error::Missing signing secret: check the four ANDROID_* repository secrets."
+            if [[ -z "${!name}" ]]; then
+              echo "::error::Missing signing secret: configure all four ANDROID_* repository secrets."
               exit 1
             fi
           done
 
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
       - name: Verify and extract source ZIP
+        shell: bash
         run: |
-          test -f StudyOSAndroidSource.zip || { echo "::error::StudyOSAndroidSource.zip not found"; exit 1; }
+          set -euo pipefail
+          test -f StudyOSAndroidSource.zip || { echo "::error::StudyOSAndroidSource.zip not found in repository root"; exit 1; }
           mkdir -p source
           unzip -oq StudyOSAndroidSource.zip -d source
 
@@ -41,60 +44,84 @@ jobs:
           java-version: '17'
 
       - name: Setup Android SDK
-        uses: android-actions/setup-android@v4
-        with:
-          packages: 'platform-tools'
+        uses: android-actions/setup-android@v3
 
       - name: Install Android SDK components
-        run: sdkmanager "platforms;android-35" "build-tools;35.0.0"
+        shell: bash
+        run: |
+          set -euo pipefail
+          sdkmanager "platform-tools" "platforms;android-35" "build-tools;35.0.0"
 
-      - name: Setup Gradle 8.9
+      - name: Setup Gradle
         uses: gradle/gradle-build-action@v3
         with:
           gradle-version: '8.9'
 
       - name: Locate Android project
+        id: locate
         shell: bash
         run: |
-          PROJECT_FILE=$(find "$GITHUB_WORKSPACE/source" -type f \( -name build.gradle -o -name build.gradle.kts \) -print -quit)
-          if [ -z "$PROJECT_FILE" ]; then
+          set -euo pipefail
+          PROJECT_FILE=$(find "$GITHUB_WORKSPACE/source" -type f \( -name build.gradle -o -name build.gradle.kts \) -not -path '*/build/*' -print -quit)
+          if [[ -z "$PROJECT_FILE" ]]; then
             echo "::error::Android Gradle project not found in source ZIP"
             exit 1
           fi
           PROJECT_DIR=$(dirname "$PROJECT_FILE")
-          echo "PROJECT_DIR=$PROJECT_DIR" >> "$GITHUB_ENV"
+          echo "project_dir=$PROJECT_DIR" >> "$GITHUB_OUTPUT"
           echo "Found Android project: $PROJECT_DIR"
 
       - name: Build Release APK
         shell: bash
-        run: |
-          cd "$PROJECT_DIR"
-          gradle --no-daemon --stacktrace assembleRelease
-
-      - name: Align and sign APK
-        shell: bash
         env:
-          KEYSTORE_B64: \${{ secrets.ANDROID_KEYSTORE_BASE64 }}
-          KEY_ALIAS: \${{ secrets.ANDROID_KEY_ALIAS }}
-          STORE_PASSWORD: \${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
-          KEY_PASSWORD: \${{ secrets.ANDROID_KEY_PASSWORD }}
+          PROJECT_DIR: ${{ steps.locate.outputs.project_dir }}
         run: |
           set -euo pipefail
+          cd "$PROJECT_DIR"
+          if [[ -f ./gradlew ]]; then
+            chmod +x ./gradlew
+            ./gradlew --no-daemon --stacktrace assembleRelease
+          else
+            gradle --no-daemon --stacktrace assembleRelease
+          fi
+
+      - name: Align, sign, and verify APK
+        shell: bash
+        env:
+          PROJECT_DIR: ${{ steps.locate.outputs.project_dir }}
+          KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          STORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          set -euo pipefail
+          umask 077
+          KEYSTORE="$RUNNER_TEMP/studyos-release.jks"
+          ALIGNED="$RUNNER_TEMP/StudyOS-aligned.apk"
+          trap 'rm -f "$KEYSTORE" "$ALIGNED"' EXIT
+
           APK=$(find "$PROJECT_DIR" -type f -path "*/build/outputs/apk/release/*.apk" ! -name "*-androidTest*.apk" -print -quit)
-          if [ -z "$APK" ]; then
+          if [[ -z "$APK" ]]; then
             echo "::error::Release APK was not generated"
             exit 1
           fi
 
-          printf '%s' "$KEYSTORE_B64" | base64 --decode > "$RUNNER_TEMP/studyos-release.jks"
+          printf '%s' "$KEYSTORE_B64" | base64 --decode > "$KEYSTORE"
           BUILD_TOOLS="$ANDROID_HOME/build-tools/35.0.0"
-          "$BUILD_TOOLS/zipalign" -p -f 4 "$APK" "$RUNNER_TEMP/StudyOS-aligned.apk"
+          test -x "$BUILD_TOOLS/zipalign"
+          test -x "$BUILD_TOOLS/apksigner"
+          "$BUILD_TOOLS/zipalign" -p -f 4 "$APK" "$ALIGNED"
 
           mkdir -p "$GITHUB_WORKSPACE/apk-output"
-          "$BUILD_TOOLS/apksigner" sign --ks "$RUNNER_TEMP/studyos-release.jks" --ks-key-alias "$KEY_ALIAS" --ks-pass env:STORE_PASSWORD --key-pass env:KEY_PASSWORD --out "$GITHUB_WORKSPACE/apk-output/StudyOS-Release-Signed.apk" "$RUNNER_TEMP/StudyOS-aligned.apk"
+          "$BUILD_TOOLS/apksigner" sign \
+            --ks "$KEYSTORE" \
+            --ks-key-alias "$KEY_ALIAS" \
+            --ks-pass env:STORE_PASSWORD \
+            --key-pass env:KEY_PASSWORD \
+            --out "$GITHUB_WORKSPACE/apk-output/StudyOS-Release-Signed.apk" \
+            "$ALIGNED"
 
           "$BUILD_TOOLS/apksigner" verify --verbose --print-certs "$GITHUB_WORKSPACE/apk-output/StudyOS-Release-Signed.apk"
-          rm -f "$RUNNER_TEMP/studyos-release.jks"
 
       - name: Upload signed APK
         uses: actions/upload-artifact@v4
