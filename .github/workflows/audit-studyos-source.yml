@@ -1,0 +1,48 @@
+name: Audit StudyOS Android source
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/audit-studyos-source.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Extract Android source
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -f StudyOSAndroidSource.zip
+          mkdir -p source
+          unzip -oq StudyOSAndroidSource.zip -d source
+          echo "SOURCE FILES:"
+          find source -type f | sort | head -250
+          echo
+          echo "ANDROID PROJECT FILES:"
+          find source -type f \( -name 'AndroidManifest.xml' -o -name 'MainActivity.java' -o -name 'build.gradle' -o -name 'build.gradle.kts' -o -name 'gradle.properties' \) -print | sort
+
+      - name: Package extracted source for review
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd source
+          zip -qr ../StudyOS-Extracted-Android-Source.zip .
+          cd ..
+          sha256sum StudyOS-Extracted-Android-Source.zip
+
+      - name: Upload extracted source
+        uses: actions/upload-artifact@v4
+        with:
+          name: StudyOS-Extracted-Android-Source
+          path: StudyOS-Extracted-Android-Source.zip
+          if-no-files-found: error
+          retention-days: 3
