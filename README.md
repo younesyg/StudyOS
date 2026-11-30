@@ -126,7 +126,18 @@ StudyOS با فناوری‌های وب توسعه داده شده و نسخه �
 
 </div>
 
-[متن حقوق مالکیت (LICENSE)](LICENSE)
+**اسناد حقوقی و مالکیت**
+
+- [اعلامیه حق نشر](COPYRIGHT.md)
+- [اعلامیه نام و نشان تجاری](TRADEMARKS.md)
+- [اطلاعیه حقوقی](NOTICE.md)
+- [بیانیه مالکیت پروژه](LEGAL/OWNERSHIP_DECLARATION.md)
+- [فهرست دارایی‌های اختصاصی](LEGAL/ASSET_MANIFEST.md)
+- [LICENSE — All Rights Reserved](LICENSE)
+
+### ارتباط با توسعه‌دهنده
+
+[تلگرام توسعه‌دهنده: @unesyg](https://t.me/unesyg)
 
 </div>
 
@@ -171,7 +182,18 @@ Bug reports and feature suggestions can be submitted via [GitHub Issues](https:/
 
 **All rights reserved.** Public visibility of this repository is for viewing source code only. No permission is granted to copy, reuse, modify, redistribute, or commercially use StudyOS code without prior written permission from the copyright holder.
 
-[View the rights notice (LICENSE)](LICENSE)
+**Legal & Ownership Documents**
+
+- [Copyright Notice](COPYRIGHT.md)
+- [Trademark & Brand Notice](TRADEMARKS.md)
+- [Legal Notice](NOTICE.md)
+- [Ownership Declaration](LEGAL/OWNERSHIP_DECLARATION.md)
+- [Original Asset Inventory](LEGAL/ASSET_MANIFEST.md)
+- [LICENSE — All Rights Reserved](LICENSE)
+
+### Developer Contact
+
+Telegram: [@unesyg](https://t.me/unesyg)
 
 ---
 
