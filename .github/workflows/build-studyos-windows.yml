@@ -1,13 +1,15 @@
-name: Build StudyOS Tauri Portable (ZIP Upload)
+name: Build and Release StudyOS Tauri for Windows
 
 on:
   workflow_dispatch:
   push:
     paths:
       - 'StudyOS_Tauri_GitHub_Ready.zip'
+    tags:
+      - 'v*'
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build-windows:
@@ -44,32 +46,51 @@ jobs:
         working-directory: tauri-source
         run: npm install --no-audit --no-fund
 
-      - name: Build Tauri Windows app
+      - name: Build Tauri Windows app and installer
         working-directory: tauri-source
         run: npm run build
 
-      - name: Create portable ZIP
+      - name: Prepare release files
         shell: pwsh
         run: |
+          $releaseDir = "release-files"
+          New-Item -ItemType Directory -Force -Path $releaseDir | Out-Null
+
           $exe = "tauri-source/src-tauri/target/release/studyos.exe"
           if (!(Test-Path $exe)) { throw "Expected Tauri executable missing: $exe" }
-          New-Item -ItemType Directory -Force -Path "portable/StudyOS" | Out-Null
-          Copy-Item $exe "portable/StudyOS/StudyOS.exe"
+          Copy-Item $exe "$releaseDir/StudyOS.exe"
+
+          $installer = Get-ChildItem "tauri-source/src-tauri/target/release/bundle/nsis" -Filter "*.exe" -ErrorAction SilentlyContinue | Select-Object -First 1
+          if (!$installer) { throw "NSIS installer was not generated." }
+          Copy-Item $installer.FullName "$releaseDir/StudyOS-Windows-Setup.exe"
+
           @'
-          StudyOS Portable - Tauri/WebView2 experimental build
-          Run StudyOS.exe. WebView2 Runtime is required on Windows.
-          Test data persistence, PDF export, dialogs, downloads, and memory use
-          before replacing your existing installation.
-          '@ | Set-Content "portable/StudyOS/README.txt"
-          Compress-Archive -Path "portable/StudyOS/*" -DestinationPath "StudyOS-Tauri-Windows-Portable.zip" -Force
+          StudyOS Portable (Tauri/WebView2)
+          Launch StudyOS.exe.
+          Microsoft Edge WebView2 Runtime is required.
+          This experimental portable package should be tested before replacing any existing version.
+          '@ | Set-Content "$releaseDir/README.txt"
+
+          Compress-Archive -Path "$releaseDir/*" -DestinationPath "StudyOS-Windows-Portable.zip" -Force
 
       - name: Upload build artifact
         uses: actions/upload-artifact@v4
         with:
-          name: StudyOS-Tauri-Windows-Portable
+          name: StudyOS-Tauri-Windows-Build
           path: |
-            tauri-source/src-tauri/target/release/studyos.exe
-            tauri-source/src-tauri/target/release/bundle/nsis/*.exe
-            StudyOS-Tauri-Windows-Portable.zip
+            release-files/StudyOS-Windows-Setup.exe
+            release-files/StudyOS.exe
+            StudyOS-Windows-Portable.zip
           if-no-files-found: error
           retention-days: 30
+
+      - name: Publish GitHub Release for version tag
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          name: StudyOS ${{ github.ref_name }}
+          generate_release_notes: true
+          files: |
+            release-files/StudyOS-Windows-Setup.exe
+            release-files/StudyOS.exe
+            StudyOS-Windows-Portable.zip
