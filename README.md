@@ -25,7 +25,7 @@ One repository for StudyOS Android and Windows desktop builds.
 The Windows build is created by GitHub Actions on a hosted Windows runner. No Windows build tools are required on your computer.
 
 **Setup (one time):**
-- Upload the provided Windows source bundle to `windows/StudyOSWindowsSource.zip` (see Windows bundle setup notes).
+- Upload the provided Windows source bundle to `StudyOSWindowsSource.zip` (see Windows bundle setup notes).
 - Open **Actions → Build StudyOS Windows Portable** and select **Run workflow**.
 
 The workflow artifact is named `StudyOS-Windows-Portable-11.37` and contains the portable executable.
@@ -33,7 +33,7 @@ The workflow artifact is named `StudyOS-Windows-Portable-11.37` and contains the
 ## Source layout
 
 - `StudyOSAndroidSource.zip`: Android project source used by the APK workflow
-- `windows/StudyOSWindowsSource.zip`: Electron desktop source bundle (uploaded once)
+- `StudyOSWindowsSource.zip`: Electron desktop source bundle (uploaded once)
 - `.github/workflows/build-studyos-android.yml`: Android build
 - `.github/workflows/build-studyos-windows.yml`: Windows portable build
 
