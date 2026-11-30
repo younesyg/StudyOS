@@ -3,6 +3,8 @@ name: Build StudyOS Android APK
 on:
   workflow_dispatch:
   push:
+    branches:
+      - main
     paths:
       - 'StudyOSAndroidSource.zip'
       - '.github/workflows/build-studyos-android.yml'
@@ -101,10 +103,10 @@ jobs:
           if-no-files-found: error
           retention-days: 14
 
-      - name: Publish APK to GitHub Release
+      - name: Publish APK to Android-specific GitHub Release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v11.37
+          tag_name: android-v11.37
           name: StudyOS Android 11.37
           body: |
             StudyOS Android APK release.
@@ -113,4 +115,4 @@ jobs:
             Platform: Android
           files: apk-output/StudyOS.apk
           overwrite_files: true
-          make_latest: true
+          make_latest: false
