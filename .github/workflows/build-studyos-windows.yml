@@ -1,31 +1,30 @@
-name: Build StudyOS Windows Portable
+name: Build StudyOS Tauri Portable (ZIP Upload)
 
 on:
   workflow_dispatch:
   push:
     paths:
-      - 'StudyOSWindowsSource.zip'
+      - 'StudyOS_Tauri_GitHub_Ready.zip'
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   build-windows:
     runs-on: windows-latest
     steps:
-      - name: Checkout
+      - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Prepare source bundle
+      - name: Extract uploaded Tauri source ZIP
         shell: pwsh
         run: |
-          if (!(Test-Path "StudyOSWindowsSource.zip")) {
-            throw "Upload StudyOSWindowsSource.zip first."
-          }
-          New-Item -ItemType Directory -Force -Path "build-source" | Out-Null
-          Expand-Archive -Path "StudyOSWindowsSource.zip" -DestinationPath "build-source" -Force
-          if (!(Test-Path "build-source/package.json") -or !(Test-Path "build-source/main.js") -or !(Test-Path "build-source/index.html")) {
-            throw "Windows bundle is missing package.json, main.js, or index.html."
+          $zip = "StudyOS_Tauri_GitHub_Ready.zip"
+          if (!(Test-Path $zip)) { throw "Upload $zip to the repository root first." }
+          New-Item -ItemType Directory -Force -Path "tauri-source" | Out-Null
+          Expand-Archive -Path $zip -DestinationPath "tauri-source" -Force
+          if (!(Test-Path "tauri-source/package.json") -or !(Test-Path "tauri-source/src-tauri/tauri.conf.json") -or !(Test-Path "tauri-source/frontend/index.html")) {
+            throw "ZIP layout is invalid. Expected package.json, src-tauri/tauri.conf.json, and frontend/index.html at its root."
           }
 
       - name: Setup Node.js
@@ -33,30 +32,44 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Install dependencies
-        working-directory: build-source
+      - name: Setup Rust stable
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cache Rust
+        uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: tauri-source/src-tauri -> target
+
+      - name: Install npm dependencies
+        working-directory: tauri-source
         run: npm install --no-audit --no-fund
 
-      - name: Build portable Windows EXE
-        working-directory: build-source
-        run: npm run dist
+      - name: Build Tauri Windows app
+        working-directory: tauri-source
+        run: npm run build
 
-      - name: Upload temporary build artifact (backup)
+      - name: Create portable ZIP
+        shell: pwsh
+        run: |
+          $exe = "tauri-source/src-tauri/target/release/studyos.exe"
+          if (!(Test-Path $exe)) { throw "Expected Tauri executable missing: $exe" }
+          New-Item -ItemType Directory -Force -Path "portable/StudyOS" | Out-Null
+          Copy-Item $exe "portable/StudyOS/StudyOS.exe"
+          @'
+          StudyOS Portable - Tauri/WebView2 experimental build
+          Run StudyOS.exe. WebView2 Runtime is required on Windows.
+          Test data persistence, PDF export, dialogs, downloads, and memory use
+          before replacing your existing installation.
+          '@ | Set-Content "portable/StudyOS/README.txt"
+          Compress-Archive -Path "portable/StudyOS/*" -DestinationPath "StudyOS-Tauri-Windows-Portable.zip" -Force
+
+      - name: Upload build artifact
         uses: actions/upload-artifact@v4
         with:
-          name: StudyOS-Windows-Portable-11.37
-          path: build-source/dist/*.exe
+          name: StudyOS-Tauri-Windows-Portable
+          path: |
+            tauri-source/src-tauri/target/release/studyos.exe
+            tauri-source/src-tauri/target/release/bundle/nsis/*.exe
+            StudyOS-Tauri-Windows-Portable.zip
           if-no-files-found: error
           retention-days: 30
-
-      - name: Publish Windows EXE to GitHub Releases
-        uses: softprops/action-gh-release@v2
-        with:
-          tag_name: windows-v11.37-build-${{ github.run_number }}
-          name: StudyOS Windows Portable 11.37 (Build ${{ github.run_number }})
-          body: |
-            Automated Windows portable build of StudyOS 11.37.
-            This release contains the Windows EXE generated from StudyOSWindowsSource.zip.
-          files: build-source/dist/*.exe
-          draft: false
-          prerelease: false
