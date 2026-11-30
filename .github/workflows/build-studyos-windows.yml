@@ -54,11 +54,13 @@ jobs:
         shell: pwsh
         run: |
           $releaseDir = "release-files"
-          New-Item -ItemType Directory -Force -Path $releaseDir | Out-Null
+          $portableDir = "portable-package"
+          New-Item -ItemType Directory -Force -Path $releaseDir, $portableDir | Out-Null
 
           $exe = "tauri-source/src-tauri/target/release/studyos.exe"
           if (!(Test-Path $exe)) { throw "Expected Tauri executable missing: $exe" }
           Copy-Item $exe "$releaseDir/StudyOS.exe"
+          Copy-Item $exe "$portableDir/StudyOS.exe"
 
           $installer = Get-ChildItem "tauri-source/src-tauri/target/release/bundle/nsis" -Filter "*.exe" -ErrorAction SilentlyContinue | Select-Object -First 1
           if (!$installer) { throw "NSIS installer was not generated." }
@@ -69,9 +71,9 @@ jobs:
           Launch StudyOS.exe.
           Microsoft Edge WebView2 Runtime is required.
           This experimental portable package should be tested before replacing any existing version.
-          '@ | Set-Content "$releaseDir/README.txt"
+          '@ | Set-Content "$portableDir/README.txt"
 
-          Compress-Archive -Path "$releaseDir/*" -DestinationPath "StudyOS-Windows-Portable.zip" -Force
+          Compress-Archive -Path "$portableDir/*" -DestinationPath "StudyOS-Windows-Portable.zip" -Force
 
       - name: Upload build artifact
         uses: actions/upload-artifact@v4
