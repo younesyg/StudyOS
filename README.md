@@ -223,18 +223,19 @@
 
 <div align="center">
 
-**StudyOS را بهتر کنیم!**
+<sub>تجربه، ایده یا مشکلی که دیدید را با ما در میان بگذارید.</sub>
 
-<a href="https://github.com/younesyg/StudyOS/issues">🐛 گزارش مشکل · 💡 پیشنهاد ایده در GitHub</a>
+<br/>
 
-<a href="https://t.me/unesyg">💬 ارتباط مستقیم با توسعه‌دهنده در تلگرام</a>
+<a href="https://github.com/younesyg/StudyOS/issues"><img src="https://img.shields.io/badge/FEEDBACK-GITHUB%20ISSUES-24292e?style=for-the-badge&logo=github&logoColor=white" alt="Feedback on GitHub Issues"/></a>
+<a href="https://t.me/unesyg"><img src="https://img.shields.io/badge/CONTACT-TELEGRAM-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Contact via Telegram"/></a>
 
 </div>
 
-- **گزارش خطا یا پیشنهاد قابلیت:** [ثبت Issue در GitHub](https://github.com/younesyg/StudyOS/issues)
-- **ارتباط مستقیم یا درخواست مجوز استفاده از محتوا:** [تلگرام @unesyg](https://t.me/unesyg)
+- **گزارش خطا، پیشنهاد یا درخواست قابلیت:** [GitHub Issues](https://github.com/younesyg/StudyOS/issues)
+- **ارتباط مستقیم یا درخواست مجوز استفاده از محتوا:** [تلگرام توسعه‌دهنده](https://t.me/unesyg)
 
-<sub>برای بررسی سریع‌تر مشکلات، نسخه برنامه و مراحل رخ دادن خطا را بنویسید.</sub>
+<sub>برای گزارش مشکل، نسخه برنامه و مراحل رخ دادن آن را بنویسید تا بررسی آسان‌تر شود.</sub>
 
 ## 📜 اسناد حقوقی و مالکیت
 
