@@ -1,0 +1,46 @@
+name: Build StudyOS Windows Portable
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'windows/StudyOSWindowsSource.zip'
+      - '.github/workflows/build-studyos-windows.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Prepare source bundle
+        shell: pwsh
+        run: |
+          if (!(Test-Path "windows/StudyOSWindowsSource.zip")) {
+            throw "Upload windows/StudyOSWindowsSource.zip first."
+          }
+          New-Item -ItemType Directory -Force -Path "build-source" | Out-Null
+          Expand-Archive -Path "windows/StudyOSWindowsSource.zip" -DestinationPath "build-source" -Force
+          if (!(Test-Path "build-source/package.json") -or !(Test-Path "build-source/main.js") -or !(Test-Path "build-source/index.html")) {
+            throw "Windows bundle is missing package.json, main.js, or index.html."
+          }
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install dependencies
+        working-directory: build-source
+        run: npm install --no-audit --no-fund
+      - name: Build portable Windows EXE
+        working-directory: build-source
+        run: npm run dist
+      - name: Upload Windows app
+        uses: actions/upload-artifact@v4
+        with:
+          name: StudyOS-Windows-Portable-11.37
+          path: build-source/dist/*.exe
+          if-no-files-found: error
+          retention-days: 30
