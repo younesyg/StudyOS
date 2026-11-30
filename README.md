@@ -219,21 +219,25 @@
 
 <div dir="rtl" align="right">
 
-## 💬 بازخورد، پشتیبانی و ارتباط
+## 💬 بازخورد و ارتباط
 
 <div align="center">
 
-<sub>StudyOS را بهتر کنیم — تجربه، ایده یا مشکلی که دیدید را با ما در میان بگذارید.</sub>
+**StudyOS را بهتر کنیم!**
 
-<a href="https://github.com/younesyg/StudyOS/issues"><img src="https://img.shields.io/badge/REPORT%20A%20BUG%20%2F%20IDEA-GITHUB%20ISSUES-24292e?style=for-the-badge&logo=github&logoColor=white" alt="Report a bug or suggest an idea"/></a>
-<a href="https://t.me/unesyg"><img src="https://img.shields.io/badge/CONTACT-DEVELOPER%20ON%20TELEGRAM-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Contact developer on Telegram"/></a>
+تجربه، ایده یا مشکلی که با آن روبه‌رو شدید را با ما در میان بگذارید؛  
+بازخورد شما به بهتر شدن StudyOS کمک می‌کند.
+
+<a href="https://github.com/younesyg/StudyOS/issues">🐛 گزارش مشکل · 💡 پیشنهاد ایده در GitHub</a>
+
+<a href="https://t.me/unesyg">💬 ارتباط مستقیم با توسعه‌دهنده در تلگرام</a>
 
 </div>
 
-- **گزارش خطا یا پیشنهاد قابلیت:** [GitHub Issues](https://github.com/younesyg/StudyOS/issues)
-- **ارتباط مستقیم و درخواست مجوز:** [@unesyg در تلگرام](https://t.me/unesyg)
+- **گزارش خطا یا پیشنهاد قابلیت:** [ثبت Issue در GitHub](https://github.com/younesyg/StudyOS/issues)
+- **ارتباط مستقیم یا درخواست مجوز استفاده از محتوا:** [تلگرام @unesyg](https://t.me/unesyg)
 
-<sub>اگر مشکلی گزارش می‌کنید، ذکر نسخه برنامه و مراحل تکرار آن به بررسی سریع‌تر کمک می‌کند.</sub>
+<sub>برای بررسی سریع‌تر مشکلات، نسخه برنامه و مراحل رخ دادن خطا را بنویسید.</sub>
 
 ## 📜 اسناد حقوقی و مالکیت
 
