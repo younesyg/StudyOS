@@ -6,37 +6,74 @@
 
 # StudyOS
 
-**Study planning · Focus sessions · Academic productivity**
+**برنامه‌ریزی هوشمند مطالعه · تمرکز · بهره‌وری آموزشی**
 
-One repository for StudyOS Android and Windows desktop builds.
+**Smart Study Planning · Focus · Academic Productivity**
+
+یک دستیار برای برنامه‌ریزی مطالعه، مدیریت زمان و پیگیری پیشرفت؛ در وب، ویندوز و اندروید.
+
+An all-in-one study planner for organizing study sessions, managing time, and tracking progress across Web, Windows, and Android.
 
 </div>
 
 ---
 
-## Downloads / Builds
+## 🌐 نسخه وب | Web App
 
-### Android APK
+**استفاده آنلاین از StudyOS، بدون نیاز به نصب:**
+
+[**ورود به StudyOS Web →**](https://studyosplanner.pages.dev/)
+
+Access StudyOS directly in your browser—no installation required.
+
+## 📱 نسخه اندروید | Android
+
+نسخه اندروید برای استفاده روی گوشی و تبلت.
+
+Android build for phones and tablets.
+
+**ساخت APK از GitHub Actions:**
+1. وارد تب **Actions** شوید.
+2. Workflow با نام **Build StudyOS Android APK** را انتخاب کنید.
+3. روی **Run workflow** بزنید و پس از پایان، Artifact با نام `StudyOS-Android-APK` را دریافت کنید.
+
+**Build the APK using GitHub Actions:**
 1. Open **Actions**.
 2. Select **Build StudyOS Android APK**.
-3. Run workflow and download artifact `StudyOS-Android-APK`.
+3. Run the workflow and download the `StudyOS-Android-APK` artifact.
 
-### Windows Portable EXE
-The Windows build is created by GitHub Actions on a hosted Windows runner. No Windows build tools are required on your computer.
+## 🖥️ نسخه ویندوز | Windows Desktop
 
-**Setup (one time):**
-- Upload the provided Windows source bundle to `StudyOSWindowsSource.zip` (see Windows bundle setup notes).
-- Open **Actions → Build StudyOS Windows Portable** and select **Run workflow**.
+نسخه دسکتاپ قابل حمل (Portable)؛ ساخت فایل اجرایی توسط GitHub Actions انجام می‌شود و به نصب ابزارهای ساخت روی کامپیوتر شما نیاز ندارد.
 
-The workflow artifact is named `StudyOS-Windows-Portable-11.37` and contains the portable executable.
+Portable Windows desktop build, packaged by GitHub Actions without requiring build tools on your own computer.
 
-## Source layout
+**ساخت نسخه ویندوز | Build Windows Portable:**
+1. بسته سورس ویندوز را در فایل `StudyOSWindowsSource.zip` قرار دهید (طبق راهنمای راه‌اندازی ویندوز).
+2. در **Actions**، Workflow با نام **Build StudyOS Windows Portable** را انتخاب کنید.
+3. روی **Run workflow** بزنید و Artifact نسخه ویندوز را دریافت کنید.
 
-- `StudyOSAndroidSource.zip`: Android project source used by the APK workflow
-- `StudyOSWindowsSource.zip`: Electron desktop source bundle (uploaded once)
-- `.github/workflows/build-studyos-android.yml`: Android build
-- `.github/workflows/build-studyos-windows.yml`: Windows portable build
+## 📦 ساختار ریپازیتوری | Repository Structure
 
-## Notes
+- `StudyOSAndroidSource.zip` — سورس پروژه اندروید | Android source bundle
+- `StudyOSWindowsSource.zip` — سورس دسکتاپ ویندوز | Windows desktop source bundle
+- `assets/` — لوگو و بنر پروژه | Project logo and banner
+- `.github/workflows/build-studyos-android.yml` — ساخت APK اندروید | Android APK workflow
+- `.github/workflows/build-studyos-windows.yml` — ساخت نسخه Portable ویندوز | Windows portable workflow
 
-The Android and Windows build workflows are independent. The Windows packaging is a first pass and must be tested on a real Windows machine before it is treated as a verified release.
+نسخه وب در حال حاضر از طریق وب‌سایت رسمی StudyOS ارائه می‌شود و سورس آن در این ریپازیتوری قرار نگرفته است.
+
+The web app is currently hosted separately; its source is not included in this repository.
+
+## ✨ امکانات کلی | Highlights
+
+- برنامه‌ریزی و سازمان‌دهی مطالعه | Study planning and organization
+- مدیریت زمان و جلسات تمرکز | Time management and focus sessions
+- پیگیری روند و پیشرفت تحصیلی | Study progress tracking
+- دسترسی از وب، ویندوز و اندروید | Web, Windows, and Android access
+
+## ⚠️ وضعیت پروژه | Project Status
+
+ساخت اندروید و ویندوز از طریق Workflowهای مستقل انجام می‌شود. خروجی ویندوز هنوز نیازمند آزمایش روی دستگاه واقعی است؛ بنابراین تا زمان تست، آن را نسخه آزمایشی در نظر بگیرید.
+
+Android and Windows builds use independent workflows. The Windows package should be tested on a real Windows device before being considered a verified release.
