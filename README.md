@@ -14,9 +14,9 @@
 
 # StudyOS
 
-### Your study workflow, in one place.
+### Plan smarter. Study with purpose. Track your progress.
 
-A study workspace for planning, organizing courses, focusing on sessions, and tracking progress — available on the web, Windows, and Android.
+A unified study workspace that brings courses, topics, planning, calendar scheduling, focus sessions, learning resources, and progress tracking into one place — with AI assistance when you need it.
 
 <br/>
 
@@ -30,50 +30,133 @@ A study workspace for planning, organizing courses, focusing on sessions, and tr
 
 <div dir="rtl" align="right">
 
-## معرفی
+## معرفی StudyOS
 
-**StudyOS** یک فضای یکپارچه برای مدیریت روند مطالعه است؛ از برنامه‌ریزی و سازمان‌دهی درس‌ها تا جلسات تمرکز و بررسی پیشرفت. هدف، ساده‌تر کردن مدیریت مطالعه و در دسترس نگه داشتن ابزارهای روزمره در یک محیط واحد است.
+**StudyOS** یک محیط یکپارچه برای برنامه‌ریزی، مدیریت و پیگیری مطالعه است؛ فضایی که ابزارهای مختلف مطالعه را به‌جای پراکندگی در چند برنامه، در یک محیط واحد کنار هم قرار می‌دهد.
 
-### امکانات اصلی
+از تعریف درس‌ها و مباحث گرفته تا طراحی برنامه روزانه، مشاهده برنامه در تقویم، اجرای جلسات تمرکز، ثبت عملکرد و مدیریت منابع مطالعاتی، همه در StudyOS قابل دسترسی هستند. در کنار ابزارهای برنامه‌ریزی، **مدیر هوشمند** هم امکان گفتگو با هوش مصنوعی، دریافت پیشنهاد و ساخت یا اصلاح برنامه با دستورهای متنی و صوتی را فراهم می‌کند.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+## بخش‌های اصلی برنامه
 
-### برنامه‌ریزی
-- برنامه‌ریز دستی برای چیدمان دلخواه
-- برنامه‌ریزی خودکار بر اساس تنظیمات
-- برنامه‌ریز هوشمند برای ساخت و ویرایش برنامه با دستور متنی
+### ۱. داشبورد — نمای کلی وضعیت مطالعه
 
-</td>
-<td width="50%" valign="top">
+داشبورد برای مرور سریع وضعیت مطالعه طراحی شده است تا بدون رفتن به بخش‌های مختلف، تصویر کلی از روند و برنامه خود داشته باشید.
 
-### مدیریت مطالعه
-- ساخت و مدیریت درس‌ها و مباحث
-- تقویم و زمان‌بندی جلسات
-- ثبت زمان مطالعه و روند پیشرفت
+- مشاهده ساعات مطالعه ثبت‌شده و وضعیت مطالعه
+- مرور برنامه روزانه
+- مشاهده میزان پیشرفت
+- بررسی عملکرد روزهای اخیر
+- مشاهده امتحانات و تاریخ‌های پیش رو
+- دسترسی به گفتگو با مدیر هوشمند
+- تغییر ظاهر برنامه بین حالت روشن و تاریک
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+### ۲. مدیر هوشمند — گفتگو و برنامه‌ریزی با AI
 
-### تمرکز
-- تایمر مطالعه و استراحت قابل تنظیم
-- اتصال جلسات تمرکز به درس و مبحث
-- ثبت جلسات انجام‌شده
+مدیر هوشمند فقط برای پرسش و پاسخ نیست؛ می‌توانید شرایط، محدودیت‌ها و خواسته‌های خود را توضیح دهید و از هوش مصنوعی برای کمک به تنظیم برنامه مطالعه استفاده کنید.
 
-</td>
-<td width="50%" valign="top">
+- گفتگو و درخواست راهنمایی درباره مطالعه
+- ارسال توضیحات از طریق ورودی متنی یا صوتی
+- درخواست ایجاد برنامه بر اساس درس‌ها، زمان و شرایط شما
+- دریافت برنامه به‌صورت **پیش‌نویس** قبل از اعمال
+- اصلاح پیش‌نویس با ویرایش دستی یا ارائه دستور جدید به AI
+- بررسی و تأیید نهایی برنامه قبل از ثبت آن در برنامه مطالعه
 
-### تجربه شخصی
-- تم روشن و تاریک
-- رنگ‌بندی و تنظیم اندازه فونت
-- پشتیبان‌گیری و بازیابی داده‌ها
+برنامه پیشنهادی تا زمانی که آن را بررسی و تأیید نکنید، به‌عنوان پیش‌نویس باقی می‌ماند؛ این روند به شما اجازه می‌دهد کنترل نهایی برنامه را حفظ کنید.
 
-</td>
-</tr>
-</table>
+### ۳. درس‌ها و مباحث — ساخت پایه برنامه‌ریزی
+
+پیش از برنامه‌ریزی، درس‌ها و مباحث خود را تعریف کنید تا برنامه بر اساس اطلاعات واقعی مطالعه شما شکل بگیرد.
+
+برای هر درس می‌توانید:
+- نام درس را ثبت و ویرایش کنید
+- در صورت نیاز تاریخ امتحان تعیین کنید
+- برای درس مباحث تعریف کنید
+- در صورت داشتن مباحث، زمان موردنیاز را در سطح مبحث مشخص کنید
+- وضعیت مطالعه مباحث را پیگیری کنید
+- مباحث یا درس‌هایی را که خارج از برنامه مطالعه کرده‌اید، دستی تکمیل‌شده علامت بزنید
+- اطلاعات درس و مباحث را در ادامه ویرایش کنید
+
+با تعریف مباحث، برنامه‌ریزی می‌تواند به‌جای تقسیم زمان صرفاً در سطح درس، روی موضوعات مشخص‌تر تمرکز کند.
+
+### ۴. برنامه‌ریزی مطالعه — دستی، خودکار و هوشمند
+
+StudyOS روش‌های مختلف برنامه‌ریزی را در اختیار شما قرار می‌دهد تا بر اساس ترجیح خود برنامه بسازید.
+
+**برنامه‌ریز دستی**
+- افزودن بلوک‌های مطالعه با انتخاب درس و زمان
+- کنترل مستقیم چیدمان برنامه
+- مناسب برای زمانی که می‌خواهید برنامه را خودتان تنظیم کنید
+
+**برنامه‌ریزی خودکار**
+- ایجاد برنامه بر اساس اطلاعات درس‌ها، تنظیمات و ظرفیت مطالعه
+- استفاده از اولویت‌ها و محدودیت‌های برنامه‌ریزی
+
+**برنامه‌ریز هوشمند (AI)**
+- توضیح شرایط و درخواست برنامه به زبان طبیعی
+- مشخص کردن ظرفیت مطالعه روزهای مختلف
+- تعیین روزهای خاص با ظرفیت متفاوت
+- شخصی‌سازی درس‌های روزانه؛ انتخاب درس‌هایی که باید حضور داشته باشند یا از برنامه آن روز کنار گذاشته شوند
+- دریافت پیش‌نویس و اصلاح آن پیش از تأیید
+
+### ۵. تقویم و برنامه‌ریز دستی — یک نمای یکپارچه
+
+تقویم StudyOS و برنامه‌ریز دستی در یک تجربه برنامه‌ریزی یکپارچه قرار گرفته‌اند. تقویم، محل مشاهده و مدیریت بلوک‌های مطالعه است؛ چه بلوک‌هایی که توسط برنامه‌ریزی هوشمند یا خودکار ساخته شده‌اند و چه مواردی که خودتان اضافه کرده‌اید.
+
+- مشاهده بلوک‌های برنامه مطالعه در نمای تقویم
+- مرور برنامه در روزها و هفته‌ها
+- ویرایش بلوک‌های مطالعه در صورت نیاز
+- افزودن بلوک‌های مطالعه دستی
+- علامت‌گذاری انجام‌شدن بلوک‌ها
+- نمایش بصری وضعیت مطالعه و بلوک‌های انجام‌شده
+- تشخیص بلوک‌های عقب‌افتاده یا انجام‌نشده در برنامه
+
+با این ساختار، برنامه‌های ساخته‌شده از روش‌های مختلف در یک محل قابل مشاهده و مدیریت هستند و لازم نیست برای بررسی برنامه، بین چند بخش جدا جابه‌جا شوید.
+
+### ۶. تایمر تمرکز (Pomodoro)
+
+ابزار تمرکز برای اجرای جلسه مطالعه و استراحت در بازه‌های قابل تنظیم طراحی شده است.
+
+- تنظیم مدت مطالعه و استراحت
+- اتصال جلسه تمرکز به درس و مبحث
+- اجرای جلسه و ثبت آن در تاریخچه
+- مرور جلسات ثبت‌شده
+- اعمال زمان مطالعه ثبت‌شده به برنامه، در صورت انتخاب و تأیید شما
+
+### ۷. فضای مطالعه و منابع
+
+فضای مطالعه به شما کمک می‌کند منابع موردنیاز را در کنار روند مطالعه نگه دارید.
+
+- افزودن منابع و فایل‌های مطالعاتی از دستگاه
+- پشتیبانی از منابعی مانند PDF و فایل‌های تصویری و ویدئویی، بسته به قابلیت و دستگاه
+- دسته‌بندی یا مرتبط کردن منابع با درس
+- امکان مطالعه منابع در محیط برنامه
+- افزودن یادداشت برای منابع
+- جایگزینی یا حذف منابع
+- دسترسی به فهرست منابع و مدیریت آن‌ها
+
+### ۸. عملکرد و تاریخچه مطالعه
+
+در بخش عملکرد می‌توانید فعالیت مطالعه خود را ثبت و مرور کنید.
+
+- ثبت مطالعه انجام‌شده برای درس‌ها
+- ثبت دستی مطالعه یک مبحث
+- مرور جلسات تمرکز ثبت‌شده
+- بررسی روند مطالعه و سوابق
+- تکمیل مواردی که خارج از برنامه انجام شده‌اند
+
+### ۹. شخصی‌سازی و تنظیمات
+
+StudyOS امکان تنظیم تجربه کاربری را بر اساس ترجیح شما فراهم می‌کند.
+
+- حالت روشن و تاریک
+- تنظیم رنگ و ظاهر برنامه
+- تغییر اندازه فونت
+- مدیریت داده‌های برنامه
+- تهیه و بازیابی نسخه پشتیبان برای انتقال داده بین دستگاه‌ها
+- پاک‌سازی داده‌ها در صورت نیاز
+- بررسی اتصال سرویس هوش مصنوعی
+
+---
 
 ## پلتفرم‌ها
 
@@ -83,15 +166,15 @@ A study workspace for planning, organizing courses, focusing on sessions, and tr
 
 | پلتفرم | توضیحات |
 |:---:|---|
-| 🌐 **Web** | دسترسی از طریق مرورگر |
-| 🖥️ **Windows** | اپ دسکتاپ مبتنی بر Tauri |
-| 📱 **Android** | نسخه موبایل |
+| 🌐 **Web** | استفاده از StudyOS از طریق مرورگر |
+| 🖥️ **Windows** | اپ دسکتاپ مبتنی بر Tauri و WebView2 |
+| 📱 **Android** | نسخه موبایل StudyOS |
 
 </div>
 
 <div dir="rtl" align="right">
 
-## دسترسی به StudyOS
+## شروع استفاده
 
 </div>
 
@@ -110,23 +193,16 @@ A study workspace for planning, organizing courses, focusing on sessions, and tr
 
 ## فناوری‌ها
 
-StudyOS با فناوری‌های وب توسعه داده شده و نسخه دسکتاپ ویندوز آن با **Tauri و WebView2** ارائه می‌شود.
+StudyOS با فناوری‌های وب توسعه داده شده است. نسخه دسکتاپ ویندوز از **Tauri و WebView2** استفاده می‌کند.
 
-## بازخورد
+## بازخورد و ارتباط با توسعه‌دهنده
 
-گزارش باگ و پیشنهاد قابلیت از طریق [Issues](https://github.com/younesyg/StudyOS/issues) قابل ارسال است.
+برای گزارش باگ، پیشنهاد قابلیت، پرسش درباره پروژه یا درخواست مجوز استفاده از محتوا:
 
-## حق نشر
+- [GitHub Issues](https://github.com/younesyg/StudyOS/issues)
+- [تلگرام توسعه‌دهنده — @unesyg](https://t.me/unesyg)
 
-<div dir="rtl" align="right">
-
-**تمام حقوق محفوظ است.**
-
-انتشار عمومی این مخزن فقط برای مشاهده کد است و مجوزی برای کپی‌برداری، استفاده مجدد، تغییر، بازنشر یا استفاده تجاری از کدهای StudyOS صادر نمی‌کند. هرگونه استفاده از کد، نیازمند اجازه کتبی صاحب اثر است.
-
-</div>
-
-**اسناد حقوقی و مالکیت**
+## اسناد حقوقی و مالکیت
 
 - [اعلامیه حق نشر](COPYRIGHT.md)
 - [اعلامیه نام و نشان تجاری](TRADEMARKS.md)
@@ -135,9 +211,9 @@ StudyOS با فناوری‌های وب توسعه داده شده و نسخه �
 - [فهرست دارایی‌های اختصاصی](LEGAL/ASSET_MANIFEST.md)
 - [LICENSE — All Rights Reserved](LICENSE)
 
-### ارتباط با توسعه‌دهنده
+## حق نشر
 
-[تلگرام توسعه‌دهنده: @unesyg](https://t.me/unesyg)
+**تمام حقوق محفوظ است.** دسترسی عمومی به این مخزن صرفاً برای مشاهده سورس فراهم شده و مجوزی برای کپی‌برداری، استفاده مجدد، تغییر، بازنشر یا استفاده تجاری از بخش‌های حفاظت‌شده StudyOS صادر نمی‌کند. برای هرگونه استفاده فراتر از مشاهده، اجازه کتبی صاحب حقوق اثر لازم است.
 
 </div>
 
@@ -147,43 +223,62 @@ StudyOS با فناوری‌های وب توسعه داده شده و نسخه �
 
 ## English
 
-**StudyOS** is an all-in-one study workspace for planning, course organization, focus sessions, and progress tracking.
+**StudyOS** is a unified study workspace that brings course management, planning, calendar scheduling, focus sessions, learning resources, and progress tracking together — with AI assistance when you need it.
 
-### Features
+### Explore the workspace
 
-| | |
-|---|---|
-| **Study planning** | Manual, automatic, and AI-assisted planning |
-| **Smart planner** | Build and adjust plans using natural-language instructions and personal constraints |
-| **Course organization** | Organize courses and topics in one place |
-| **Weekly calendar** | Schedule and review study sessions |
-| **Focus timer** | Configurable study and break sessions, linked to courses and topics |
-| **Progress tracking** | Review study time and completed sessions |
-| **Personalization** | Light/dark themes, color palettes, and font-size options |
-| **Data tools** | Backup and recovery options |
+#### Dashboard
+Get a quick overview of your study activity, logged study time, daily plan, progress, recent study history, and upcoming exams. The dashboard also provides quick access to the AI assistant and light/dark appearance.
+
+#### Smart Manager — AI Assistant
+Talk to the AI using text or voice input. Explain your goals, study constraints, and preferences, and ask it to create or adjust a study plan. AI-generated plans are presented as drafts first. Review the draft, edit it manually or refine it with another prompt, then approve it before it is applied to your planner.
+
+#### Courses & Topics
+Create and manage courses, optionally set exam dates, and organize each course into topics. When topics are defined, you can assign time requirements at the topic level. Track topic completion and mark topics as completed even when you studied them outside your scheduled plan.
+
+#### Study Planning
+Choose the planning workflow that fits your needs:
+- **Manual planning:** Add and arrange study blocks yourself.
+- **Automatic planning:** Generate a schedule using your course information, preferences, and planning settings.
+- **AI planning:** Describe your requirements in natural language, specify daily study capacity, and personalize which courses should be included or excluded on selected days. Review and approve the generated draft before applying it.
+
+#### Unified Calendar & Manual Planner
+The calendar and manual planner work together as a unified schedule-management experience. The calendar brings study blocks from different planning methods into one view—including AI-generated, automatically generated, and manually added blocks.
+
+- View your schedule by day or week
+- Review and edit study blocks
+- Add study blocks manually
+- Mark blocks as completed
+- See visual completion states
+- Identify scheduled blocks that were missed or left incomplete
+
+#### Focus Timer (Pomodoro)
+Set study and break durations, associate focus sessions with a course and topic, and review completed sessions in your history. Where supported, recorded focus time can be reviewed and applied to your study plan with your confirmation.
+
+#### Study Space & Resources
+Add study files from your device and keep resources organized alongside your study workflow. Supported resource types and in-app viewing may depend on the platform and file type. Associate resources with courses, add notes, replace or remove files, and browse your resource library.
+
+#### Performance & History
+Track completed study activity, record study sessions or topic progress manually, review focus-session history, and reflect on your study consistency.
+
+#### Personalization & Settings
+Customize the app with light or dark mode, visual settings, font size, data backup and restore, data clearing, and AI connection checks.
 
 ### Platforms
-
-- **Web** — use StudyOS in your browser
-- **Windows** — desktop app powered by Tauri and WebView2
+- **Web** — browser-based workspace
+- **Windows** — desktop app built with Tauri and WebView2
 - **Android** — mobile app
 
-### Get started
-
+### Launch & Downloads
 - [Open Web App](https://studyosplanner.pages.dev/)
 - [Alternative Web App (Vercel)](https://studyosplanner.vercel.app/)
 - [Download Windows / Android](https://github.com/younesyg/StudyOS/releases)
 
-### Feedback
+### Feedback & Developer Contact
+- [GitHub Issues](https://github.com/younesyg/StudyOS/issues)
+- Telegram developer: [@unesyg](https://t.me/unesyg)
 
-Bug reports and feature suggestions can be submitted via [GitHub Issues](https://github.com/younesyg/StudyOS/issues).
-
-### Copyright
-
-**All rights reserved.** Public visibility of this repository is for viewing source code only. No permission is granted to copy, reuse, modify, redistribute, or commercially use StudyOS code without prior written permission from the copyright holder.
-
-**Legal & Ownership Documents**
-
+### Legal & Ownership Documents
 - [Copyright Notice](COPYRIGHT.md)
 - [Trademark & Brand Notice](TRADEMARKS.md)
 - [Legal Notice](NOTICE.md)
@@ -191,9 +286,8 @@ Bug reports and feature suggestions can be submitted via [GitHub Issues](https:/
 - [Original Asset Inventory](LEGAL/ASSET_MANIFEST.md)
 - [LICENSE — All Rights Reserved](LICENSE)
 
-### Developer Contact
-
-Telegram: [@unesyg](https://t.me/unesyg)
+### Copyright
+**All rights reserved.** Public repository access is provided for viewing source code only. No permission is granted to copy, reuse, modify, redistribute, republish, or commercially exploit protected StudyOS materials without prior written permission from the rights holder.
 
 ---
 
