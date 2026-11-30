@@ -4,72 +4,116 @@
 
 <img src="assets/studyos-logo.svg" alt="StudyOS logo" width="120"/>
 
-# StudyOS
+# 🧠 StudyOS
 
-### برنامه‌ریزی هوشمند برای مطالعه‌ای هدفمندتر
+</div>
 
-**Smart Study Planning for a More Focused Learning Experience**
+<div dir="rtl" align="right">
+
+## سیستم مدیریت مطالعه | StudyOS
+
+**نسخه 11.37**
+
+یک محیط یکپارچه برای برنامه‌ریزی، مدیریت منابع درسی، تمرکز و پیگیری روند مطالعه.
+
+StudyOS مجموعه‌ای از ابزارهای کاربردی برای مدیریت بهتر زمان و مطالب درسی است؛ با هدف ساده‌تر کردن برنامه‌ریزی، کاهش سردرگمی و ایجاد نظم بیشتر در مسیر مطالعه. درس‌ها، برنامه‌ها، جلسات تمرکز و روند پیشرفت را در یک محیط جمع‌وجور مدیریت کن.
+
+### ⚙️ امکانات و قابلیت‌ها
+
+#### 📅 برنامه‌ریزی مطالعه
+- برنامه‌ریز دستی برای ساخت و مدیریت برنامه دلخواه
+- برنامه‌ریز خودکار برای توزیع مطالب در روزهای مختلف
+- برنامه‌ریز هوشمند با دستورهای متنی
+- تعیین ساعات مطالعه متفاوت برای هر روز
+- مدیریت حجم مطالب، اولویت‌ها و محدودیت‌ها
+- برنامه هفتگی مطالعه
+
+#### 🤖 برنامه‌ریز هوشمند
+- تنظیم برنامه با کمک هوش مصنوعی و دستورات متنی
+- تعیین شرایط و محدودیت‌های اختصاصی
+- مدیریت اولویت درس‌ها و نحوه توزیع مطالب
+- برنامه‌ریزی متناسب با نیاز و شرایط دانشجو
+
+#### ⏱️ پومودورو | Focus Timer
+- تایمر مستقل مطالعه و استراحت
+- تنظیم زمان جلسات تمرکز و استراحت
+- شروع، توقف و ادامه جلسات
+- ثبت زمان واقعی مطالعه
+- پیگیری جلسات و چرخه‌های تمرکز
+- اتصال جلسات به درس و مبحث موردنظر
+
+#### 🎨 شخصی‌سازی محیط
+- پوسته روشن و تاریک
+- پالت‌های رنگی متنوع
+- انتخاب ظاهر دلخواه
+- تنظیم اندازه فونت
+
+#### 🛠️ ابزارها و تنظیمات
+- ذخیره تنظیمات شخصی
+- پشتیبان‌گیری و بازیابی اطلاعات
+- مدیریت تنظیمات و امکانات برنامه
+
+### ✨ ویژگی‌های StudyOS
+- برنامه‌ریزی متناسب با شرایط روزانه
+- انعطاف‌پذیری در تنظیم ساعات و محدودیت‌ها
+- رابط کاربری مینیمال و قابل شخصی‌سازی
+- سازگار با نمایشگرهای دسکتاپ و موبایل
+- توسعه مستمر با تمرکز بر تجربه کاربری
+
+### 🌐 نسخه وب
+[**ورود به StudyOS**](https://studyosplanner.pages.dev/)
+
+### 📥 دریافت نسخه‌ها
+- [📱 دانلود نسخه اندروید (APK)](https://github.com/younesyg/StudyOS/releases)
+- [🖥️ دانلود نسخه ویندوز (Portable)](https://github.com/younesyg/StudyOS/releases)
+
+*فایل‌های انتشار و دانلود نسخه‌ها از بخش Releases در دسترس قرار می‌گیرند.*
+
+---
+
+**StudyOS | Version 11.37**
+
+سیستمی برای مدیریت منظم‌تر درس‌ها، برنامه‌ریزی هوشمندانه‌تر، تمرکز بهتر و کنترل بیشتر بر روند یادگیری.
 
 </div>
 
 ---
 
-## فارسی
-
-**StudyOS** یک فضای یکپارچه برای برنامه‌ریزی مطالعه، مدیریت زمان، حفظ تمرکز و پیگیری پیشرفت تحصیلی است. به‌جای برنامه‌های پراکنده، ابزارهای موردنیاز برای نظم دادن به مسیر مطالعه را در یک محیط جمع کرده‌ایم تا برنامه‌ریزی و اجرای آن ساده‌تر و روشن‌تر باشد.
-
-### امکانات
-
-- **داشبورد تحصیلی:** مرور وضعیت مطالعه، پیشرفت، برنامه روزانه و روند فعالیت
-- **برنامه‌ریزی هوشمند:** کمک به تنظیم برنامه مطالعه متناسب با درس‌ها، موضوعات و زمان در دسترس
-- **برنامه هفتگی:** مدیریت زمان‌بندی مطالعه در طول هفته
-- **مدیریت دروس و موضوعات:** سازمان‌دهی درس‌ها و مباحث
-- **جلسات تمرکز و پومودورو:** همراهی با بازه‌های مطالعه و استراحت
-- **گزارش پیشرفت:** مشاهده و ارزیابی روند مطالعه
-- **دستیار هوشمند:** تعامل برای راهنمایی و مدیریت برنامه مطالعه
-
-### در دسترس در پلتفرم‌های مختلف
-
-- 🌐 **Web:** استفاده آنلاین، بدون نصب
-- 🖥️ **Windows:** تجربه دسکتاپ
-- 📱 **Android:** استفاده روی گوشی و تبلت
-
-### ورود به StudyOS
-
-- **Cloudflare Pages:** [studyosplanner.pages.dev](https://studyosplanner.pages.dev/)
-- **StudyOS Worker:** [studyos.nova011tw9qr.workers.dev](https://studyos.nova011tw9qr.workers.dev/)
-
----
+<div align="left">
 
 ## English
 
-**StudyOS** is an integrated space for study planning, time management, focused sessions, and academic progress tracking. It brings everyday study tools together in one place to make planning easier to organize and follow.
+**StudyOS** is an integrated workspace for study planning, course organization, focus, and progress tracking. It brings practical tools together to make study routines easier to plan, manage, and follow.
 
 ### Features
 
-- **Academic dashboard:** Review study activity, progress, and daily plans
-- **Smart planning:** Organize study around courses, topics, and available time
-- **Weekly schedule:** Manage study sessions throughout the week
-- **Courses and topics:** Keep learning materials and subjects organized
-- **Focus and Pomodoro sessions:** Structure study and break intervals
-- **Progress reports:** Reflect on study habits and progress
-- **AI assistant:** Get help organizing and managing your study plan
+- **Study planning:** Manual, automatic, and AI-assisted planning modes
+- **Smart planner:** Text-based instructions, personal constraints, priorities, and course distribution
+- **Weekly schedule:** Organize study sessions across the week
+- **Course and topic management:** Keep subjects and learning topics organized
+- **Pomodoro & focus timer:** Configure study and break sessions, track time, and connect sessions to courses or topics
+- **Personalization:** Light and dark themes, color palettes, and font-size settings
+- **Tools & settings:** Personal preferences, backup, and data recovery
 
-### Available across platforms
+### Platforms
 
-- 🌐 **Web:** Access online, no installation required
-- 🖥️ **Windows:** Desktop experience
-- 📱 **Android:** Mobile and tablet
+- **Web:** Access StudyOS online
+- **Windows:** Portable desktop version
+- **Android:** Mobile app
 
-### Open StudyOS
+### 🌐 Web App
+[**Open StudyOS**](https://studyosplanner.pages.dev/)
 
-- **Cloudflare Pages:** [studyosplanner.pages.dev](https://studyosplanner.pages.dev/)
-- **StudyOS Worker:** [studyos.nova011tw9qr.workers.dev](https://studyos.nova011tw9qr.workers.dev/)
+### 📥 Downloads
+- [📱 Android APK](https://github.com/younesyg/StudyOS/releases)
+- [🖥️ Windows Portable](https://github.com/younesyg/StudyOS/releases)
+
+*Release files are published through the GitHub Releases page.*
 
 ---
 
-<div align="center">
+**StudyOS | Version 11.37**
 
-**Plan smarter. Study better. Make progress every day.**
+Plan smarter. Stay focused. Keep track of your progress.
 
 </div>
