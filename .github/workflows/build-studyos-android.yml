@@ -62,9 +62,7 @@ jobs:
       - name: Locate Android project
         shell: bash
         run: |
-          PROJECT_DIR=$(find "$GITHUB_WORKSPACE/source" \\
-            \( -name build.gradle -o -name build.gradle.kts \) \\
-            -print -quit | xargs -r dirname)
+          PROJECT_DIR=$(find "$GITHUB_WORKSPACE/source" -type f \( -name build.gradle -o -name build.gradle.kts \) -print -quit | xargs -r dirname)
 
           if [ -z "$PROJECT_DIR" ]; then
             echo "ERROR: Android Gradle project not found!"
@@ -93,9 +91,7 @@ jobs:
       - name: Find and label DEBUG APK
         shell: bash
         run: |
-          APK=$(find "$GITHUB_WORKSPACE/source" \\
-            -type f -path "*/build/outputs/apk/*/*.apk" \\
-            -print -quit)
+          APK=$(find "$GITHUB_WORKSPACE/source" -type f -path "*/build/outputs/apk/*/*.apk" -print -quit)
 
           if [ -z "$APK" ]; then
             echo "ERROR: APK was not generated!"
