@@ -5,6 +5,9 @@ on:
   push:
     branches:
       - main
+    paths:
+      - 'StudyOS_Tauri_GitHub_Ready.zip'
+      - '.github/workflows/build-studyos-windows.yml'
     tags:
       - 'v*'
 
