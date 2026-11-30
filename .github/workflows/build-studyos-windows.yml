@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'windows/StudyOSWindowsSource.zip'
+      - 'StudyOSWindowsSource.zip'
       - '.github/workflows/build-studyos-windows.yml'
 
 permissions:
@@ -19,11 +19,11 @@ jobs:
       - name: Prepare source bundle
         shell: pwsh
         run: |
-          if (!(Test-Path "windows/StudyOSWindowsSource.zip")) {
-            throw "Upload windows/StudyOSWindowsSource.zip first."
+          if (!(Test-Path "StudyOSWindowsSource.zip")) {
+            throw "Upload StudyOSWindowsSource.zip first."
           }
           New-Item -ItemType Directory -Force -Path "build-source" | Out-Null
-          Expand-Archive -Path "windows/StudyOSWindowsSource.zip" -DestinationPath "build-source" -Force
+          Expand-Archive -Path "StudyOSWindowsSource.zip" -DestinationPath "build-source" -Force
           if (!(Test-Path "build-source/package.json") -or !(Test-Path "build-source/main.js") -or !(Test-Path "build-source/index.html")) {
             throw "Windows bundle is missing package.json, main.js, or index.html."
           }
