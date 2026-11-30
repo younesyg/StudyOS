@@ -1,7 +1,20 @@
-# راه‌اندازی ساخت ویندوز StudyOS (یک‌بار)
+# راهنمای ساخت نسخه ویندوز StudyOS
 
-1. فایل `StudyOSWindowsSource.zip` را در مسیر `StudyOSWindowsSource.zip` ریپازیتوری قرار دهید (از Add file → Upload files، در ریشه ریپازیتوری).
-2. به Actions بروید و workflow **Build StudyOS Windows Portable** را اجرا کنید.
-3. پس از موفقیت، Artifact با نام `StudyOS-Windows-Portable-11.37` را دانلود کنید. فایل EXE در ZIP خروجی GitHub Actions قرار دارد.
+## ساخت دستی از GitHub Actions
 
-ساخت Windows مستقل از workflow اندروید است. نسخه اولیه باید روی ویندوز واقعی آزمایش شود.
+1. فایل سورس ویندوز با نام `StudyOS_Tauri_GitHub_Ready.zip` را در ریشه مخزن آپلود یا جایگزین کنید. نام و ساختار ZIP باید مطابق انتظار workflow باشد.
+2. وارد تب **Actions** شوید.
+3. workflow با نام **Build and Release StudyOS Tauri for Windows** را انتخاب کنید.
+4. روی **Run workflow** بزنید و اجرای دستی را آغاز کنید.
+5. پس از موفقیت، Artifact با نام **StudyOS-Tauri-Windows-Build** را از همان اجرای workflow دانلود کنید. خروجی شامل فایل Setup، فایل اجرایی و بسته Portable است (در صورت موفق بودن همه مراحل ساخت).
+
+## انتشار نسخه
+
+workflow ویندوز با push روی شاخه `main` نیز اجرا می‌شود؛ همچنین با push تگ‌هایی که با `v` شروع می‌شوند، ساخت انجام می‌دهد و در حالت تگ، فایل‌های خروجی را به GitHub Release مربوط به آن تگ اضافه می‌کند.
+
+## نکات
+
+- ساخت ویندوز مستقل از workflow اندروید است.
+- بسته Portable آزمایشی است؛ پیش از توزیع، آن را روی ویندوز واقعی بررسی کنید.
+- اجرای برنامه به WebView2 Runtime نیاز دارد.
+- موفقیت workflow به ساختار ZIP و نصب موفق وابستگی‌ها بستگی دارد.
