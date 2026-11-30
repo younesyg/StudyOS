@@ -1,89 +1,164 @@
 <div align="center">
 
-<img src="assets/studyos-banner.svg" alt="StudyOS" width="100%"/>
+<img src="assets/studyos-banner.svg" alt="StudyOS — Study planning and focus workspace" width="100%" />
 
-<img src="assets/studyos-logo.svg" alt="StudyOS logo" width="120"/>
+<br/>
+
+<a href="https://studyosplanner.pages.dev/"><strong>Open StudyOS</strong></a>
+&nbsp; • &nbsp;
+<a href="https://github.com/younesyg/StudyOS/releases"><strong>Downloads</strong></a>
+
+<br/><br/>
+
+<img src="assets/studyos-logo.svg" alt="StudyOS logo" width="100"/>
 
 # StudyOS
+
+### Your study workflow, in one place.
+
+A study workspace for planning, organizing courses, focusing on sessions, and tracking progress — available on the web, Windows, and Android.
+
+<br/>
+
+[![Version](https://img.shields.io/badge/version-11.37-2563EB?style=flat-square)](https://github.com/younesyg/StudyOS/releases)
+[![Platforms](https://img.shields.io/badge/platforms-Web%20%7C%20Windows%20%7C%20Android-64748B?style=flat-square)](#platforms)
+[![License](https://img.shields.io/badge/license-see%20repository-64748B?style=flat-square)](#)
+
+</div>
+
+---
+
+<div dir="rtl" align="right">
+
+## معرفی
+
+**StudyOS** یک فضای یکپارچه برای مدیریت روند مطالعه است؛ از برنامه‌ریزی و سازمان‌دهی درس‌ها تا جلسات تمرکز و بررسی پیشرفت. هدف، ساده‌تر کردن مدیریت مطالعه و در دسترس نگه داشتن ابزارهای روزمره در یک محیط واحد است.
+
+### امکانات اصلی
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### برنامه‌ریزی
+- برنامه‌ریز دستی برای چیدمان دلخواه
+- برنامه‌ریزی خودکار بر اساس تنظیمات
+- برنامه‌ریز هوشمند برای ساخت و ویرایش برنامه با دستور متنی
+
+</td>
+<td width="50%" valign="top">
+
+### مدیریت مطالعه
+- ساخت و مدیریت درس‌ها و مباحث
+- تقویم و زمان‌بندی جلسات
+- ثبت زمان مطالعه و روند پیشرفت
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### تمرکز
+- تایمر مطالعه و استراحت قابل تنظیم
+- اتصال جلسات تمرکز به درس و مبحث
+- ثبت جلسات انجام‌شده
+
+</td>
+<td width="50%" valign="top">
+
+### تجربه شخصی
+- تم روشن و تاریک
+- رنگ‌بندی و تنظیم اندازه فونت
+- پشتیبان‌گیری و بازیابی داده‌ها
+
+</td>
+</tr>
+</table>
+
+## پلتفرم‌ها
+
+</div>
+
+<div align="center">
+
+| پلتفرم | توضیحات |
+|:---:|---|
+| 🌐 **Web** | دسترسی از طریق مرورگر |
+| 🖥️ **Windows** | اپ دسکتاپ مبتنی بر Tauri |
+| 📱 **Android** | نسخه موبایل |
 
 </div>
 
 <div dir="rtl" align="right">
 
-## سیستم مدیریت مطالعه
+## دسترسی به StudyOS
 
-**نسخه 11.37**
+</div>
 
-StudyOS محیطی یکپارچه برای برنامه‌ریزی مطالعه، مدیریت درس‌ها، تمرکز و پیگیری پیشرفت است.
+<div align="center">
 
-### امکانات
+<a href="https://studyosplanner.pages.dev/"><img src="https://img.shields.io/badge/Launch-Web%20App-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Launch web app"/></a>
+<a href="https://github.com/younesyg/StudyOS/releases"><img src="https://img.shields.io/badge/Download-Releases-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub releases"/></a>
 
-- **برنامه‌ریزی مطالعه:** برنامه‌ریز دستی، خودکار و هوشمند
-- **برنامه‌ریز هوشمند:** ساخت و تنظیم برنامه با دستورهای متنی و محدودیت‌های شخصی
-- **تقویم هفتگی:** مدیریت زمان‌بندی جلسات مطالعه
-- **مدیریت درس و مبحث:** سازمان‌دهی درس‌ها و موضوعات
-- **تایمر تمرکز:** جلسات مطالعه و استراحت قابل تنظیم، ثبت زمان و اتصال به درس/مبحث
-- **شخصی‌سازی:** پوسته روشن و تاریک، رنگ‌بندی و اندازه فونت
-- **ابزارها:** تنظیمات، پشتیبان‌گیری و بازیابی داده‌ها
+</div>
 
-### نسخه‌ها
+<div dir="rtl" align="right">
 
-- **وب:** استفاده آنلاین از طریق مرورگر
-- **ویندوز:** نسخه دسکتاپ مبتنی بر Tauri
-- **اندروید:** اپلیکیشن موبایل
+- [نسخه وب — Cloudflare Pages](https://studyosplanner.pages.dev/)
+- [نسخه وب — Vercel](https://studyosplanner.vercel.app/)
+- [دانلود نسخه ویندوز و اندروید](https://github.com/younesyg/StudyOS/releases)
 
-### نسخه آنلاین
+## فناوری‌ها
 
-- [StudyOS — Vercel](https://studyosplanner.vercel.app/)
-- [StudyOS — Cloudflare Pages](https://studyosplanner.pages.dev/)
+StudyOS با فناوری‌های وب توسعه داده شده و نسخه دسکتاپ ویندوز آن با **Tauri و WebView2** ارائه می‌شود.
 
-### دانلود
+## مشارکت و بازخورد
 
-[**صفحه دانلودها و Releases**](https://github.com/younesyg/StudyOS/releases)
-
-از بخش Releases نسخه موردنظر خود را انتخاب کنید. فایل‌های ویندوز و APK اندروید در انتشارهای مربوطه قرار می‌گیرند.
+گزارش باگ، پیشنهاد قابلیت و مشارکت در توسعه مورد استقبال قرار می‌گیرد. برای مطرح کردن پیشنهاد یا گزارش مشکل از بخش [Issues](https://github.com/younesyg/StudyOS/issues) استفاده کنید.
 
 </div>
 
 ---
 
-<div align="left">
+<div align="center">
 
 ## English
 
-StudyOS is an integrated workspace for study planning, course organization, focus sessions, and progress tracking.
+**StudyOS** is an all-in-one study workspace for planning, course organization, focus sessions, and progress tracking.
 
 ### Features
 
-- **Study planning:** Manual, automatic, and AI-assisted planning
-- **Smart planner:** Natural-language instructions, personal constraints, and priorities
-- **Weekly schedule:** Organize study sessions
-- **Courses and topics:** Keep learning materials structured
-- **Focus timer:** Configurable study/break sessions and time tracking
-- **Personalization:** Light/dark themes, color palettes, and font-size settings
-- **Tools:** Preferences, backup, and data recovery
+| | |
+|---|---|
+| **Study planning** | Manual, automatic, and AI-assisted planning |
+| **Smart planner** | Build and adjust plans using natural-language instructions and personal constraints |
+| **Course organization** | Organize courses and topics in one place |
+| **Weekly calendar** | Schedule and review study sessions |
+| **Focus timer** | Configurable study and break sessions, linked to courses and topics |
+| **Progress tracking** | Review study time and completed sessions |
+| **Personalization** | Light/dark themes, color palettes, and font-size options |
+| **Data tools** | Backup and recovery options |
 
 ### Platforms
 
-- **Web:** Browser-based access
-- **Windows:** Tauri desktop app
-- **Android:** Mobile app
+- **Web** — use StudyOS in your browser
+- **Windows** — desktop app powered by Tauri and WebView2
+- **Android** — mobile app
 
-### Web app
+### Get started
 
-- [StudyOS — Vercel](https://studyosplanner.vercel.app/)
-- [StudyOS — Cloudflare Pages](https://studyosplanner.pages.dev/)
+- [Open Web App](https://studyosplanner.pages.dev/)
+- [Alternative Web App (Vercel)](https://studyosplanner.vercel.app/)
+- [Download Windows / Android](https://github.com/younesyg/StudyOS/releases)
 
-### Downloads
+### Feedback
 
-[**GitHub Releases**](https://github.com/younesyg/StudyOS/releases)
-
-Choose the platform and package you need from Releases.
+Ideas, bug reports, and contributions are welcome. Visit [GitHub Issues](https://github.com/younesyg/StudyOS/issues).
 
 ---
 
-**StudyOS 11.37**
+<sub>StudyOS · Version 11.37</sub>
 
-Plan smarter. Stay focused. Keep track of your progress.
+**Plan your time. Focus on what matters.**
 
 </div>
