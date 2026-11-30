@@ -60,8 +60,9 @@ StudyOS مجموعه‌ای از ابزارهای کاربردی برای مدی
 - سازگار با نمایشگرهای دسکتاپ و موبایل
 - توسعه مستمر با تمرکز بر تجربه کاربری
 
-### 🌐 نسخه وب
-[**ورود به StudyOS**](https://studyosplanner.pages.dev/)
+### 🌐 نسخه‌های آنلاین
+- [**ورود به StudyOS — Vercel**](https://studyosplanner.vercel.app/)
+- [**ورود به StudyOS — Cloudflare Pages**](https://studyosplanner.pages.dev/)
 
 ### 📥 دریافت نسخه‌ها
 - [📱 دانلود نسخه اندروید (APK)](https://github.com/younesyg/StudyOS/releases)
@@ -102,7 +103,8 @@ StudyOS مجموعه‌ای از ابزارهای کاربردی برای مدی
 - **Android:** Mobile app
 
 ### 🌐 Web App
-[**Open StudyOS**](https://studyosplanner.pages.dev/)
+- [**Open StudyOS — Vercel**](https://studyosplanner.vercel.app/)
+- [**Open StudyOS — Cloudflare Pages**](https://studyosplanner.pages.dev/)
 
 ### 📥 Downloads
 - [📱 Android APK](https://github.com/younesyg/StudyOS/releases)
