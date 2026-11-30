@@ -1,14 +1,14 @@
 # Changelog
 
-All notable repository and Android build changes will be documented here.
+All notable StudyOS repository, documentation, and build workflow changes are recorded here.
 
 ## Unreleased
 
-- Repository made private for development.
-- Added repository overview and Android APK build instructions.
-- Added StudyOS project logo and banner assets.
-- Added GitHub Actions workflow documentation for debug APK builds.
+- Updated repository documentation, project branding, and legal notices.
+- Added GitHub Actions workflows for Android and Windows builds.
+- Added security reporting guidance in `SECURITY.md`.
+- Security settings are configured in GitHub; their status may change independently of this file.
 
-## Versioning
+## Versioned releases
 
-When Android app versions are confirmed, entries will use the app version (for example, `11.29`) and include the release date and notable changes. Unverified changes will not be listed as shipped features.
+Release entries should describe changes verified in published application or release artifacts. Include release date, platform, and notable user-facing changes. Avoid listing unverified work as shipped.
