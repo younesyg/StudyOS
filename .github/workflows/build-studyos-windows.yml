@@ -3,13 +3,17 @@ name: Build and Release StudyOS Tauri for Windows
 on:
   workflow_dispatch:
   push:
-    paths:
-      - 'StudyOS_Tauri_GitHub_Ready.zip'
+    branches:
+      - main
     tags:
       - 'v*'
 
 permissions:
   contents: write
+
+concurrency:
+  group: studyos-windows-build-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
   build-windows:
@@ -64,7 +68,7 @@ jobs:
 
           $installer = Get-ChildItem "tauri-source/src-tauri/target/release/bundle/nsis" -Filter "*.exe" -ErrorAction SilentlyContinue | Select-Object -First 1
           if (!$installer) { throw "NSIS installer was not generated." }
-          Copy-Item $installer.FullName "$releaseDir/StudyOS-Windows-Setup.exe"
+          Copy-Item $installer "$releaseDir/StudyOS-Windows-Setup.exe"
 
           @'
           StudyOS Portable (Tauri/WebView2)
