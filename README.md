@@ -22,7 +22,7 @@ A study workspace for planning, organizing courses, focusing on sessions, and tr
 
 [![Version](https://img.shields.io/badge/version-11.37-2563EB?style=flat-square)](https://github.com/younesyg/StudyOS/releases)
 [![Platforms](https://img.shields.io/badge/platforms-Web%20%7C%20Windows%20%7C%20Android-64748B?style=flat-square)](#platforms)
-[![License](https://img.shields.io/badge/license-see%20repository-64748B?style=flat-square)](#)
+[![Rights](https://img.shields.io/badge/source-rights%20reserved-64748B?style=flat-square)](#copyright)
 
 </div>
 
@@ -112,9 +112,13 @@ A study workspace for planning, organizing courses, focusing on sessions, and tr
 
 StudyOS با فناوری‌های وب توسعه داده شده و نسخه دسکتاپ ویندوز آن با **Tauri و WebView2** ارائه می‌شود.
 
-## مشارکت و بازخورد
+## بازخورد
 
-گزارش باگ، پیشنهاد قابلیت و مشارکت در توسعه مورد استقبال قرار می‌گیرد. برای مطرح کردن پیشنهاد یا گزارش مشکل از بخش [Issues](https://github.com/younesyg/StudyOS/issues) استفاده کنید.
+گزارش باگ و پیشنهاد قابلیت از طریق [Issues](https://github.com/younesyg/StudyOS/issues) قابل ارسال است.
+
+## حق نشر
+
+© StudyOS. All rights reserved. انتشار عمومی مخزن صرفاً برای مشاهده کد است و به‌معنای اعطای مجوز کپی، استفاده مجدد، تغییر، توزیع یا استفاده تجاری از کد نیست. برای هرگونه استفاده، اجازه کتبی صاحب اثر لازم است.
 
 </div>
 
@@ -153,7 +157,11 @@ StudyOS با فناوری‌های وب توسعه داده شده و نسخه �
 
 ### Feedback
 
-Ideas, bug reports, and contributions are welcome. Visit [GitHub Issues](https://github.com/younesyg/StudyOS/issues).
+Bug reports and feature suggestions can be submitted via [GitHub Issues](https://github.com/younesyg/StudyOS/issues).
+
+### Copyright
+
+© StudyOS. All rights reserved. Public visibility of this repository is for viewing source code only and does not grant permission to copy, reuse, modify, distribute, or commercially use the code. Written permission from the copyright holder is required.
 
 ---
 
