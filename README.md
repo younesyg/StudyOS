@@ -14,9 +14,7 @@
 
 # StudyOS
 
-### Plan smarter. Study with purpose. Track your progress.
-
-A unified study workspace for courses, weekly schedules, focus sessions, learning resources, and progress tracking — with AI assistance when you need it.
+### برنامه‌ریزی بهتر، تمرکز بیشتر، پیشرفت روشن‌تر
 
 <br/>
 
@@ -155,7 +153,7 @@ A unified study workspace for courses, weekly schedules, focus sessions, learnin
 
 ### ۹. شخصی‌سازی و تنظیمات 🎨
 
-StudyOS امکان تنظیم تجربه کاربری را بر اساس ترجیح شما فراهم می‌کند.
+با تنظیمات StudyOS، محیط برنامه را مطابق سلیقه خود شخصی‌سازی کنید.
 
 - حالت روشن و تاریک
 - تنظیم رنگ و ظاهر برنامه
@@ -214,14 +212,14 @@ StudyOS امکان تنظیم تجربه کاربری را بر اساس ترج�
 </div>
 
 
-<sub>نام فناوری‌ها در جدول جداگانه نمایش داده شده تا ترکیب فارسی و انگلیسی باعث به‌هم‌ریختگی جهت متن نشود.</sub>
+
 
 ## بازخورد و ارتباط با توسعه‌دهنده
 
 برای گزارش باگ، پیشنهاد قابلیت، پرسش درباره پروژه یا درخواست مجوز استفاده از محتوا:
 
 - [GitHub Issues](https://github.com/younesyg/StudyOS/issues)
-- [تلگرام توسعه‌دهنده — @unesyg](https://t.me/unesyg)
+- 💬 [ارتباط با توسعه‌دهنده در تلگرام — @unesyg](https://t.me/unesyg)
 
 ## اسناد حقوقی و مالکیت
 
@@ -244,7 +242,14 @@ StudyOS امکان تنظیم تجربه کاربری را بر اساس ترج�
 
 ## English
 
-**StudyOS** is a unified study workspace that brings course management, planning, calendar scheduling, focus sessions, learning resources, and progress tracking together — with AI assistance when you need it.
+### Plan smarter. Study with purpose. Track your progress.
+
+</div>
+
+
+<div align="left">
+
+A unified study workspace for courses, weekly schedules, focus sessions, learning resources, and progress tracking — with AI assistance when you need it.
 
 ### Explore the workspace ✨
 
