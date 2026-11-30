@@ -2,6 +2,17 @@ name: Build StudyOS Android APK
 
 on:
   workflow_dispatch:
+    inputs:
+      release_version:
+        description: Android release version (e.g. 11.37)
+        required: true
+        default: '11.37'
+        type: string
+      publish_debug_release:
+        description: Publish this DEBUG APK as a clearly labeled test release
+        required: false
+        default: false
+        type: boolean
   push:
     branches:
       - main
@@ -51,8 +62,8 @@ jobs:
       - name: Locate Android project
         shell: bash
         run: |
-          PROJECT_DIR=$(find "$GITHUB_WORKSPACE/source" \
-            \( -name build.gradle -o -name build.gradle.kts \) \
+          PROJECT_DIR=$(find "$GITHUB_WORKSPACE/source" \\
+            \( -name build.gradle -o -name build.gradle.kts \) \\
             -print -quit | xargs -r dirname)
 
           if [ -z "$PROJECT_DIR" ]; then
@@ -67,7 +78,7 @@ jobs:
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v4
 
-      - name: Build APK
+      - name: Build DEBUG APK
         shell: bash
         run: |
           cd "$PROJECT_DIR"
@@ -79,11 +90,11 @@ jobs:
             gradle --no-daemon assembleDebug
           fi
 
-      - name: Find APK
+      - name: Find and label DEBUG APK
         shell: bash
         run: |
-          APK=$(find "$GITHUB_WORKSPACE/source" \
-            -type f -path "*/build/outputs/apk/*/*.apk" \
+          APK=$(find "$GITHUB_WORKSPACE/source" \\
+            -type f -path "*/build/outputs/apk/*/*.apk" \\
             -print -quit)
 
           if [ -z "$APK" ]; then
@@ -92,27 +103,31 @@ jobs:
           fi
 
           mkdir -p "$GITHUB_WORKSPACE/apk-output"
-          cp "$APK" "$GITHUB_WORKSPACE/apk-output/StudyOS.apk"
-          echo "APK successfully found: $APK"
+          cp "$APK" "$GITHUB_WORKSPACE/apk-output/StudyOS-Android-Debug.apk"
+          echo "DEBUG APK successfully found: $APK"
 
-      - name: Upload APK artifact
+      - name: Upload DEBUG APK artifact
         uses: actions/upload-artifact@v4
         with:
-          name: StudyOS-Android-APK
-          path: apk-output/StudyOS.apk
+          name: StudyOS-Android-Debug-APK
+          path: apk-output/StudyOS-Android-Debug.apk
           if-no-files-found: error
           retention-days: 14
 
-      - name: Publish APK to Android-specific GitHub Release
+      - name: Publish explicitly requested DEBUG test release
+        if: github.event_name == 'workflow_dispatch' && inputs.publish_debug_release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: android-v11.37
-          name: StudyOS Android 11.37
+          tag_name: android-v${{ inputs.release_version }}
+          name: StudyOS Android ${{ inputs.release_version }} (DEBUG TEST)
           body: |
-            StudyOS Android APK release.
+            **Testing build — DEBUG APK**
 
-            Version: 11.37
+            Version label: ${{ inputs.release_version }}
             Platform: Android
-          files: apk-output/StudyOS.apk
+
+            This APK is built with the debug variant and debug signing.
+            It is provided for testing and is not a production-signed release.
+          files: apk-output/StudyOS-Android-Debug.apk
           overwrite_files: true
           make_latest: false
