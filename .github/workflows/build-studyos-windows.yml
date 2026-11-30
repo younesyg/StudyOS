@@ -7,7 +7,7 @@ on:
       - 'StudyOSWindowsSource.zip'
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build-windows:
@@ -15,6 +15,7 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+
       - name: Prepare source bundle
         shell: pwsh
         run: |
@@ -26,20 +27,36 @@ jobs:
           if (!(Test-Path "build-source/package.json") -or !(Test-Path "build-source/main.js") -or !(Test-Path "build-source/index.html")) {
             throw "Windows bundle is missing package.json, main.js, or index.html."
           }
+
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
           node-version: '22'
+
       - name: Install dependencies
         working-directory: build-source
         run: npm install --no-audit --no-fund
+
       - name: Build portable Windows EXE
         working-directory: build-source
         run: npm run dist
-      - name: Upload Windows app
+
+      - name: Upload temporary build artifact (backup)
         uses: actions/upload-artifact@v4
         with:
           name: StudyOS-Windows-Portable-11.37
           path: build-source/dist/*.exe
           if-no-files-found: error
           retention-days: 30
+
+      - name: Publish Windows EXE to GitHub Releases
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: windows-v11.37-build-${{ github.run_number }}
+          name: StudyOS Windows Portable 11.37 (Build ${{ github.run_number }})
+          body: |
+            Automated Windows portable build of StudyOS 11.37.
+            This release contains the Windows EXE generated from StudyOSWindowsSource.zip.
+          files: build-source/dist/*.exe
+          draft: false
+          prerelease: false
