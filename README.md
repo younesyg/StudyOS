@@ -16,7 +16,7 @@
 
 ### Plan smarter. Study with purpose. Track your progress.
 
-A unified study workspace that brings courses, topics, planning, calendar scheduling, focus sessions, learning resources, and progress tracking into one place — with AI assistance when you need it.
+A unified study workspace for courses, weekly schedules, focus sessions, learning resources, and progress tracking — with AI assistance when you need it.
 
 <br/>
 
@@ -34,9 +34,27 @@ A unified study workspace that brings courses, topics, planning, calendar schedu
 
 **StudyOS** یک محیط یکپارچه برای برنامه‌ریزی، مدیریت و پیگیری مطالعه است؛ فضایی که ابزارهای مختلف مطالعه را به‌جای پراکندگی در چند برنامه، در یک محیط واحد کنار هم قرار می‌دهد.
 
-از تعریف درس‌ها و مباحث گرفته تا طراحی برنامه روزانه، مشاهده برنامه در تقویم، اجرای جلسات تمرکز، ثبت عملکرد و مدیریت منابع مطالعاتی، همه در StudyOS قابل دسترسی هستند. در کنار ابزارهای برنامه‌ریزی، **مدیر هوشمند** هم امکان گفتگو با هوش مصنوعی، دریافت پیشنهاد و ساخت یا اصلاح برنامه با دستورهای متنی و صوتی را فراهم می‌کند.
+از مدیریت درس‌ها و مباحث تا برنامه هفتگی، جلسات تمرکز، ثبت عملکرد و منابع مطالعاتی، همه در StudyOS کنار هم قرار گرفته‌اند. در کنار ابزارهای برنامه‌ریزی، **مدیر هوشمند** هم امکان گفتگو با هوش مصنوعی، دریافت پیشنهاد و ساخت یا اصلاح برنامه با دستورهای متنی و صوتی را فراهم می‌کند.
 
-## بخش‌های اصلی برنامه 🚀
+## امکانات StudyOS 🚀
+
+<div align="center">
+
+| بخش | کاربرد |
+|:---:|---|
+| 📊 داشبورد | نمای کلی، پیشرفت و برنامه روزانه |
+| 🤖 مدیر هوشمند | گفتگو، دریافت پیشنهاد و برنامه‌ریزی با AI |
+| 📚 درس‌ها و مباحث | مدیریت درس‌ها، مباحث و امتحان‌ها |
+| ⚙️ برنامه‌ریزی خودکار | تولید برنامه بر اساس اطلاعات و تنظیمات |
+| 🗓️ برنامه هفتگی | مشاهده، ویرایش، ثبت مطالعه و افزودن بلوک |
+| ⏱️ تایمر تمرکز | اجرای جلسات مطالعه و استراحت |
+| 📁 فضای مطالعه | مدیریت منابع و فایل‌های مطالعاتی |
+| 📈 عملکرد | مرور فعالیت‌ها و تاریخچه |
+| 🎨 تنظیمات | شخصی‌سازی ظاهر و مدیریت داده‌ها |
+
+</div>
+
+
 
 ### ۱. داشبورد 📊 — نمای کلی وضعیت مطالعه
 
@@ -78,25 +96,16 @@ A unified study workspace that brings courses, topics, planning, calendar schedu
 
 با تعریف مباحث، برنامه‌ریزی می‌تواند به‌جای تقسیم زمان صرفاً در سطح درس، روی موضوعات مشخص‌تر تمرکز کند.
 
-### ۴. برنامه‌ریزی مطالعه — دستی، خودکار و هوشمند
+### ۴. برنامه‌ریزی خودکار ⚙️
 
-StudyOS روش‌های مختلف برنامه‌ریزی را در اختیار شما قرار می‌دهد تا بر اساس ترجیح خود برنامه بسازید.
+با استفاده از اطلاعات درس‌ها و مباحث، تنظیمات و ظرفیت مطالعه، برنامه مطالعه خود را به‌صورت خودکار ایجاد کنید.
 
-**برنامه‌ریز دستی**
-- افزودن بلوک‌های مطالعه با انتخاب درس و زمان
-- کنترل مستقیم چیدمان برنامه
-- مناسب برای زمانی که می‌خواهید برنامه را خودتان تنظیم کنید
 
-**برنامه‌ریزی خودکار**
-- ایجاد برنامه بر اساس اطلاعات درس‌ها، تنظیمات و ظرفیت مطالعه
-- استفاده از اولویت‌ها و محدودیت‌های برنامه‌ریزی
-
-**برنامه‌ریز هوشمند (AI)**
-- توضیح شرایط و درخواست برنامه به زبان طبیعی
-- مشخص کردن ظرفیت مطالعه روزهای مختلف
-- تعیین روزهای خاص با ظرفیت متفاوت
-- شخصی‌سازی درس‌های روزانه؛ انتخاب درس‌هایی که باید حضور داشته باشند یا از برنامه آن روز کنار گذاشته شوند
-- دریافت پیش‌نویس و اصلاح آن پیش از تأیید
+| قابلیت | توضیح |
+|---|---|
+| 🧩 ساخت برنامه | تنظیم برنامه بر اساس درس‌ها و مباحث تعریف‌شده |
+| ⏳ ظرفیت مطالعه | توجه به زمان در دسترس و تنظیمات برنامه‌ریزی |
+| 🎯 اولویت‌ها | استفاده از اولویت‌ها و محدودیت‌های ثبت‌شده |
 
 ### ۵. تقویم و برنامه‌ریز دستی — یک نمای یکپارچه
 
@@ -193,12 +202,19 @@ StudyOS امکان تنظیم تجربه کاربری را بر اساس ترج�
 
 ## فناوری‌ها 🛠️
 
-StudyOS بر پایه فناوری‌های وب ساخته شده و برای اجرا در پلتفرم‌های مختلف آماده شده است.
+<div align="center">
 
-- 🌐 **Web:** رابط وب و میزبانی نسخه آنلاین
-- 🖥️ **Windows Desktop:** Tauri + WebView2
-- 📱 **Android:** نسخه موبایل
-- 🤖 **AI:** اتصال به سرویس هوش مصنوعی از طریق Gateway سمت سرور
+| لایه | فناوری / توضیح |
+|:---:|---|
+| 🌐 **وب** | رابط کاربری مبتنی بر فناوری‌های وب |
+| 🖥️ **دسکتاپ ویندوز** | <code dir="ltr">Tauri + WebView2</code> |
+| 📱 **موبایل** | اپلیکیشن Android |
+| 🤖 **هوش مصنوعی** | ارتباط با سرویس AI از طریق درگاه سمت سرور (Gateway) |
+
+</div>
+
+
+<sub>نام فناوری‌ها در جدول جداگانه نمایش داده شده تا ترکیب فارسی و انگلیسی باعث به‌هم‌ریختگی جهت متن نشود.</sub>
 
 ## بازخورد و ارتباط با توسعه‌دهنده
 
@@ -230,7 +246,7 @@ StudyOS بر پایه فناوری‌های وب ساخته شده و برای �
 
 **StudyOS** is a unified study workspace that brings course management, planning, calendar scheduling, focus sessions, learning resources, and progress tracking together — with AI assistance when you need it.
 
-### Explore the workspace
+### Explore the workspace ✨
 
 #### Dashboard 📊
 Get a quick overview of your study activity, logged study time, daily plan, progress, recent study history, and upcoming exams. The dashboard also provides quick access to the AI assistant and light/dark appearance.
@@ -242,16 +258,17 @@ Talk to the AI using text or voice input. Explain your goals, study constraints,
 Create and manage courses, optionally set exam dates, and organize each course into topics. When topics are defined, you can assign time requirements at the topic level. Track topic completion and mark topics as completed even when you studied them outside your scheduled plan.
 
 #### Automatic Study Planning ⚙️
-Generate a study schedule using your courses, topics, planning preferences, and configured study capacity. AI-assisted plan creation and refinement are available through the Smart Manager.
+Generate a study schedule using your courses, topics, planning preferences, and configured study capacity. AI-assisted plan creation and refinement are handled through the Smart Manager.
 
 #### Weekly Schedule 🗓️
-The weekly schedule is the unified place to view and manage study blocks—whether generated automatically, suggested through the Smart Manager, or added manually.
+The weekly schedule is where you can see and manage your complete study plan.
 
-- View the study schedule for the week
-- Add study blocks manually
-- Edit blocks and their time slots
-- Mark blocks as completed
-- See completed and unfinished blocks at a glance
+| Feature | What you can do |
+|---|---|
+| 👀 View | See the full weekly study plan |
+| ✏️ Edit | Update study blocks and their time |
+| ✅ Status | Mark a block as studied |
+| ➕ Add | Create a new study block |
 
 #### Focus Timer ⏱️ (Pomodoro)
 Set study and break durations, associate focus sessions with a course and topic, and review completed sessions in your history. Where supported, recorded focus time can be reviewed and applied to your study plan with your confirmation.
@@ -266,9 +283,12 @@ Track completed study activity, record study sessions or topic progress manually
 Customize the app with light or dark mode, visual settings, font size, data backup and restore, data clearing, and AI connection checks.
 
 ### Platforms 🌍
-- **Web** — browser-based workspace
-- **Windows** — desktop app built with Tauri and WebView2
-- **Android** — mobile app
+
+| Platform | Description |
+|:---:|---|
+| 🌐 **Web** | Browser-based workspace |
+| 🖥️ **Windows** | Desktop app using <code>Tauri + WebView2</code> |
+| 📱 **Android** | Mobile app |
 
 ### Launch & Downloads
 - [Open Web App](https://studyosplanner.pages.dev/)
