@@ -1,79 +1,75 @@
 <div align="center">
 
-<img src="assets/studyos-banner.svg" alt="StudyOS — Plan Smarter. Study Better." width="100%"/>
+<img src="assets/studyos-banner.svg" alt="StudyOS" width="100%"/>
 
-<img src="assets/studyos-logo.svg" alt="StudyOS app icon" width="120"/>
+<img src="assets/studyos-logo.svg" alt="StudyOS logo" width="120"/>
 
 # StudyOS
 
-**برنامه‌ریزی هوشمند مطالعه · تمرکز · بهره‌وری آموزشی**
+### برنامه‌ریزی هوشمند برای مطالعه‌ای هدفمندتر
 
-**Smart Study Planning · Focus · Academic Productivity**
-
-یک دستیار برای برنامه‌ریزی مطالعه، مدیریت زمان و پیگیری پیشرفت؛ در وب، ویندوز و اندروید.
-
-An all-in-one study planner for organizing study sessions, managing time, and tracking progress across Web, Windows, and Android.
+**Smart Study Planning for a More Focused Learning Experience**
 
 </div>
 
 ---
 
-## 🌐 نسخه وب | Web App
+## فارسی
 
-**استفاده آنلاین از StudyOS، بدون نیاز به نصب:**
+**StudyOS** یک فضای یکپارچه برای برنامه‌ریزی مطالعه، مدیریت زمان، حفظ تمرکز و پیگیری پیشرفت تحصیلی است. به‌جای برنامه‌های پراکنده، ابزارهای موردنیاز برای نظم دادن به مسیر مطالعه را در یک محیط جمع کرده‌ایم تا برنامه‌ریزی و اجرای آن ساده‌تر و روشن‌تر باشد.
 
-[**ورود به StudyOS Web →**](https://studyosplanner.pages.dev/)
+### امکانات
 
-Access StudyOS directly in your browser—no installation required.
+- **داشبورد تحصیلی:** مرور وضعیت مطالعه، پیشرفت، برنامه روزانه و روند فعالیت
+- **برنامه‌ریزی هوشمند:** کمک به تنظیم برنامه مطالعه متناسب با درس‌ها، موضوعات و زمان در دسترس
+- **برنامه هفتگی:** مدیریت زمان‌بندی مطالعه در طول هفته
+- **مدیریت دروس و موضوعات:** سازمان‌دهی درس‌ها و مباحث
+- **جلسات تمرکز و پومودورو:** همراهی با بازه‌های مطالعه و استراحت
+- **گزارش پیشرفت:** مشاهده و ارزیابی روند مطالعه
+- **دستیار هوشمند:** تعامل برای راهنمایی و مدیریت برنامه مطالعه
 
-## 📱 نسخه اندروید | Android
+### در دسترس در پلتفرم‌های مختلف
 
-نسخه اندروید برای استفاده روی گوشی و تبلت.
+- 🌐 **Web:** استفاده آنلاین، بدون نصب
+- 🖥️ **Windows:** تجربه دسکتاپ
+- 📱 **Android:** استفاده روی گوشی و تبلت
 
-Android build for phones and tablets.
+### ورود به StudyOS
 
-**ساخت APK از GitHub Actions:**
-1. وارد تب **Actions** شوید.
-2. Workflow با نام **Build StudyOS Android APK** را انتخاب کنید.
-3. روی **Run workflow** بزنید و پس از پایان، Artifact با نام `StudyOS-Android-APK` را دریافت کنید.
+- **Cloudflare Pages:** [studyosplanner.pages.dev](https://studyosplanner.pages.dev/)
+- **StudyOS Worker:** [studyos.nova011tw9qr.workers.dev](https://studyos.nova011tw9qr.workers.dev/)
 
-**Build the APK using GitHub Actions:**
-1. Open **Actions**.
-2. Select **Build StudyOS Android APK**.
-3. Run the workflow and download the `StudyOS-Android-APK` artifact.
+---
 
-## 🖥️ نسخه ویندوز | Windows Desktop
+## English
 
-نسخه دسکتاپ قابل حمل (Portable)؛ ساخت فایل اجرایی توسط GitHub Actions انجام می‌شود و به نصب ابزارهای ساخت روی کامپیوتر شما نیاز ندارد.
+**StudyOS** is an integrated space for study planning, time management, focused sessions, and academic progress tracking. It brings everyday study tools together in one place to make planning easier to organize and follow.
 
-Portable Windows desktop build, packaged by GitHub Actions without requiring build tools on your own computer.
+### Features
 
-**ساخت نسخه ویندوز | Build Windows Portable:**
-1. بسته سورس ویندوز را در فایل `StudyOSWindowsSource.zip` قرار دهید (طبق راهنمای راه‌اندازی ویندوز).
-2. در **Actions**، Workflow با نام **Build StudyOS Windows Portable** را انتخاب کنید.
-3. روی **Run workflow** بزنید و Artifact نسخه ویندوز را دریافت کنید.
+- **Academic dashboard:** Review study activity, progress, and daily plans
+- **Smart planning:** Organize study around courses, topics, and available time
+- **Weekly schedule:** Manage study sessions throughout the week
+- **Courses and topics:** Keep learning materials and subjects organized
+- **Focus and Pomodoro sessions:** Structure study and break intervals
+- **Progress reports:** Reflect on study habits and progress
+- **AI assistant:** Get help organizing and managing your study plan
 
-## 📦 ساختار ریپازیتوری | Repository Structure
+### Available across platforms
 
-- `StudyOSAndroidSource.zip` — سورس پروژه اندروید | Android source bundle
-- `StudyOSWindowsSource.zip` — سورس دسکتاپ ویندوز | Windows desktop source bundle
-- `assets/` — لوگو و بنر پروژه | Project logo and banner
-- `.github/workflows/build-studyos-android.yml` — ساخت APK اندروید | Android APK workflow
-- `.github/workflows/build-studyos-windows.yml` — ساخت نسخه Portable ویندوز | Windows portable workflow
+- 🌐 **Web:** Access online, no installation required
+- 🖥️ **Windows:** Desktop experience
+- 📱 **Android:** Mobile and tablet
 
-نسخه وب در حال حاضر از طریق وب‌سایت رسمی StudyOS ارائه می‌شود و سورس آن در این ریپازیتوری قرار نگرفته است.
+### Open StudyOS
 
-The web app is currently hosted separately; its source is not included in this repository.
+- **Cloudflare Pages:** [studyosplanner.pages.dev](https://studyosplanner.pages.dev/)
+- **StudyOS Worker:** [studyos.nova011tw9qr.workers.dev](https://studyos.nova011tw9qr.workers.dev/)
 
-## ✨ امکانات کلی | Highlights
+---
 
-- برنامه‌ریزی و سازمان‌دهی مطالعه | Study planning and organization
-- مدیریت زمان و جلسات تمرکز | Time management and focus sessions
-- پیگیری روند و پیشرفت تحصیلی | Study progress tracking
-- دسترسی از وب، ویندوز و اندروید | Web, Windows, and Android access
+<div align="center">
 
-## ⚠️ وضعیت پروژه | Project Status
+**Plan smarter. Study better. Make progress every day.**
 
-ساخت اندروید و ویندوز از طریق Workflowهای مستقل انجام می‌شود. خروجی ویندوز هنوز نیازمند آزمایش روی دستگاه واقعی است؛ بنابراین تا زمان تست، آن را نسخه آزمایشی در نظر بگیرید.
-
-Android and Windows builds use independent workflows. The Windows package should be tested on a real Windows device before being considered a verified release.
+</div>
