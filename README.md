@@ -118,7 +118,15 @@ StudyOS با فناوری‌های وب توسعه داده شده و نسخه �
 
 ## حق نشر
 
-© StudyOS. All rights reserved. انتشار عمومی مخزن صرفاً برای مشاهده کد است و به‌معنای اعطای مجوز کپی، استفاده مجدد، تغییر، توزیع یا استفاده تجاری از کد نیست. برای هرگونه استفاده، اجازه کتبی صاحب اثر لازم است.
+<div dir="rtl" align="right">
+
+**تمام حقوق محفوظ است.**
+
+انتشار عمومی این مخزن فقط برای مشاهده کد است و مجوزی برای کپی‌برداری، استفاده مجدد، تغییر، بازنشر یا استفاده تجاری از کدهای StudyOS صادر نمی‌کند. هرگونه استفاده از کد، نیازمند اجازه کتبی صاحب اثر است.
+
+</div>
+
+[متن حقوق مالکیت (LICENSE)](LICENSE)
 
 </div>
 
@@ -161,7 +169,9 @@ Bug reports and feature suggestions can be submitted via [GitHub Issues](https:/
 
 ### Copyright
 
-© StudyOS. All rights reserved. Public visibility of this repository is for viewing source code only and does not grant permission to copy, reuse, modify, distribute, or commercially use the code. Written permission from the copyright holder is required.
+**All rights reserved.** Public visibility of this repository is for viewing source code only. No permission is granted to copy, reuse, modify, redistribute, or commercially use StudyOS code without prior written permission from the copyright holder.
+
+[View the rights notice (LICENSE)](LICENSE)
 
 ---
 
