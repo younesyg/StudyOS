@@ -19,7 +19,7 @@
 
 <br/>
 
-[![Version](https://img.shields.io/badge/version-11.37-2563EB?style=flat-square)](https://github.com/younesyg/StudyOS/releases)
+[![Version](https://img.shields.io/badge/version-11.42-2563EB?style=flat-square)](https://github.com/younesyg/StudyOS/releases)
 [![Platforms](https://img.shields.io/badge/platform-Web%20%7C%20Windows%20%7C%20Android-64748B?style=flat-square)](#-پلتفرمها)
 [![Rights](https://img.shields.io/badge/license-All%20Rights%20Reserved-64748B?style=flat-square)](LICENSE)
 
@@ -31,9 +31,9 @@
 
 ## ✨ درباره StudyOS
 
-**StudyOS** یک فضای یکپارچه برای مدیریت مطالعه است؛ از تعریف درس‌ها و مباحث گرفته تا برنامه‌ریزی، ثبت جلسات تمرکز و بررسی روند پیشرفت.
+**StudyOS** یک سامانه یکپارچه برای مدیریت مطالعه است؛ از تعریف درس‌ها و مباحث و تنظیم برنامه هفتگی گرفته تا اجرای جلسات تمرکز، ثبت عملکرد و بررسی روند پیشرفت.
 
-ابزارهای مطالعه در یک محیط کنار هم قرار گرفته‌اند تا بتوانید برنامه‌تان را تنظیم کنید، فعالیت‌ها را ثبت کنید و مسیر مطالعاتی خود را بهتر دنبال کنید. **مدیر هوشمند** نیز برای گفتگو، دریافت پیشنهاد و ایجاد یا اصلاح برنامه با کمک AI در دسترس است.
+در نسخه 11.42، محور اصلی تجربه کاربری بر داشبورد، مجرای هوشمند، برنامه‌ریزی خودکار، برنامه هفتگی و ثبت عملکرد مطالعه قرار دارد. امکانات هر پلتفرم ممکن است متفاوت باشد؛ جزئیات این تفاوت‌ها در بخش پلتفرم‌ها آمده است.
 
 </div>
 
@@ -43,15 +43,14 @@
 
 | 📌 بخش | ✨ کاربرد |
 |:---:|---|
-| 📊 **داشبورد** | مشاهده وضعیت مطالعه، برنامه روزانه، پیشرفت و فعالیت‌های اخیر |
-| 🤖 **مدیر هوشمند** | گفتگو با AI، دریافت پیشنهاد و ساخت یا اصلاح برنامه با متن و ورودی صوتی |
-| 📚 **درس‌ها و مباحث** | تعریف درس، مبحث، تاریخ امتحان و پیگیری تکمیل مطالعه |
-| ⚙️ **برنامه‌ریزی خودکار** | ایجاد برنامه مطالعه بر اساس اطلاعات و تنظیمات ثبت‌شده |
-| 🗓️ **برنامه هفتگی** | مشاهده و مدیریت برنامه؛ ویرایش یا افزودن بلوک و ثبت انجام مطالعه |
-| ⏱️ **تایمر تمرکز** | اجرای جلسه مطالعه و استراحت و اتصال به درس یا مبحث |
-| 📁 **فضای مطالعه** | نگهداری و مدیریت منابع مطالعاتی |
-| 📈 **عملکرد و تاریخچه** | مرور فعالیت‌ها و سوابق مطالعه |
-| 🎨 **شخصی‌سازی** | تنظیم ظاهر و ترجیحات برنامه |
+| 📊 **داشبورد** | نمای کلی ساعات مطالعه، برنامه روزانه، درصد پیشرفت، روزهای اخیر، امتحانات و دسترسی سریع به ابزارهای اصلی |
+| 🤖 **مجرای هوشمند** | گفتگو با هوش مصنوعی و درخواست ایجاد یا اصلاح برنامه بر اساس اطلاعات و دستورهای کاربر |
+| 📚 **درس‌ها و مباحث** | تعریف و مدیریت درس‌ها، مباحث، زمان موردنیاز و وضعیت مطالعه |
+| ⚙️ **برنامه‌ریزی خودکار** | ساخت برنامه مطالعه با استفاده از اطلاعات دروس، مباحث، اولویت‌ها و محدودیت‌ها |
+| 🗓️ **برنامه هفتگی** | مدیریت یکپارچه بلوک‌های مطالعه، افزودن و ویرایش بلوک‌ها و ثبت انجام مطالعه |
+| ⏱️ **تایمر تمرکز** | اجرای زمان مطالعه و استراحت با الگوی پیش‌فرض ۲۵/۵ دقیقه |
+| 📈 **ثبت عملکرد مطالعه** | مشاهده و پیگیری فعالیت‌ها و جلسات مطالعه ثبت‌شده |
+| 🎨 **تنظیمات و شخصی‌سازی** | تنظیم ظاهر برنامه، ترجیحات و مدیریت داده‌ها |
 
 </div>
 
@@ -59,119 +58,110 @@
 
 <div dir="rtl" align="right">
 
-## 🧩 بخش‌های برنامه
+## 🧩 راهنمای بخش‌های برنامه
 
 <details open>
-<summary><strong>📊 داشبورد — نمای کلی مطالعه</strong></summary>
+<summary><strong>📊 داشبورد — نمای کلی وضعیت مطالعه</strong></summary>
 
-- مرور زمان مطالعه ثبت‌شده
-- مشاهده برنامه روزانه
-- بررسی پیشرفت و فعالیت روزهای اخیر
-- مشاهده امتحانات پیش رو
-- دسترسی سریع به مدیر هوشمند
-- انتخاب ظاهر روشن یا تاریک
+داشبورد برای مشاهده سریع وضعیت فعلی و دسترسی به بخش‌های پرکاربرد طراحی شده است.
 
-</details>
-
-<details>
-<summary><strong>🤖 مدیر هوشمند — دستیار مطالعه مبتنی بر AI</strong></summary>
-
-با مدیر هوشمند می‌توانید خواسته‌ها، شرایط و محدودیت‌های مطالعه خود را مطرح کنید و برای ایجاد یا اصلاح برنامه کمک بگیرید.
-
-- گفتگو با ورودی متنی یا صوتی
-- درخواست ساخت یا اصلاح برنامه مطالعه
-- دریافت برنامه پیشنهادی در قالب پیش‌نویس
-- ویرایش پیش‌نویس یا درخواست اصلاح دوباره
-- بررسی و تأیید برنامه قبل از اعمال تغییرات
+- مشاهده ساعات مطالعه و وضعیت برنامه روزانه
+- بررسی درصد پیشرفت و فعالیت روزهای اخیر
+- مرور امتحانات پیش رو
+- دسترسی سریع به برنامه‌ریزی و ابزارهای هوشمند
+- مشاهده موارد تکمیل‌نشده و بخش‌های نیازمند پیگیری
 
 </details>
 
 <details>
-<summary><strong>📚 درس‌ها و مباحث</strong></summary>
+<summary><strong>🤖 مجرای هوشمند — دستیار برنامه‌ریزی مبتنی بر AI</strong></summary>
 
-اطلاعات پایه برنامه مطالعه خود را تعریف و مدیریت کنید.
+در مجرای هوشمند می‌توانید با زبان طبیعی درباره برنامه مطالعه درخواست بدهید. هوش مصنوعی باید اطلاعات موجود در StudyOS و دستورهای صریح شما را در نظر بگیرد.
 
-- افزودن و ویرایش درس‌ها
-- تعریف مباحث برای هر درس
-- ثبت تاریخ امتحان در صورت نیاز
-- مشخص‌کردن زمان موردنیاز مباحث
-- پیگیری وضعیت تکمیل مباحث
-- ثبت تکمیل مطالعه خارج از برنامه
-
-</details>
-
-<details>
-<summary><strong>⚙️ برنامه‌ریزی خودکار</strong></summary>
-
-از اطلاعات درس‌ها و مباحث، ظرفیت مطالعه و تنظیمات برنامه برای ایجاد برنامه مطالعه استفاده کنید.
-
-- ایجاد برنامه بر اساس اطلاعات ثبت‌شده
-- در نظر گرفتن ظرفیت و ترجیحات برنامه‌ریزی
-- استفاده از اولویت‌ها و محدودیت‌های تنظیم‌شده
+- گفتگو و ارسال درخواست متنی
+- درخواست ایجاد برنامه مطالعه
+- درخواست اصلاح برنامه و تغییرات موردنظر
+- دریافت پیشنهاد و بررسی نتیجه پیش از اعمال آن
+- استفاده از اطلاعات دروس، مباحث و محدودیت‌های ثبت‌شده در برنامه
 
 </details>
 
 <details>
-<summary><strong>🗓️ برنامه هفتگی</strong></summary>
+<summary><strong>📚 درس‌ها و مباحث — مدیریت محتوای مطالعه</strong></summary>
 
-نمای یکپارچه برای مشاهده و مدیریت بلوک‌های مطالعه برنامه‌ریزی‌شده.
+اطلاعات پایه موردنیاز برای برنامه‌ریزی و پیگیری مطالعه را در این بخش ثبت کنید.
 
-- مشاهده برنامه هفتگی
-- ویرایش بلوک‌های مطالعه و زمان آن‌ها
-- افزودن بلوک جدید به‌صورت دستی
-- ثبت وضعیت انجام مطالعه
-
-</details>
-
-<details>
-<summary><strong>⏱️ تایمر تمرکز (Pomodoro)</strong></summary>
-
-برای اجرای جلسات مطالعه و استراحت از تایمر استفاده کنید.
-
-- تنظیم مدت مطالعه و استراحت
-- اتصال جلسه به درس و مبحث
-- ثبت جلسات و مرور تاریخچه
-- بررسی و اعمال زمان ثبت‌شده در برنامه با تأیید شما، در صورت پشتیبانی
+- افزودن، ویرایش و مدیریت درس‌ها
+- تعریف مباحث مرتبط با هر درس
+- ثبت زمان موردنیاز و اطلاعات مرتبط با مطالعه
+- تعیین تاریخ امتحان، در صورت نیاز
+- پیگیری وضعیت مطالعه و تکمیل مباحث
 
 </details>
 
 <details>
-<summary><strong>📁 فضای مطالعه و منابع</strong></summary>
+<summary><strong>⚙️ برنامه‌ریزی خودکار — ساخت برنامه مطالعه</strong></summary>
 
-منابع موردنیاز مطالعه را در کنار روند کار خود نگهداری کنید.
+برنامه‌ریزی خودکار با توجه به داده‌های ثبت‌شده و تنظیمات شما، برای چیدن برنامه مطالعه کمک می‌کند.
 
-- افزودن و مدیریت فایل‌ها و منابع
-- ارتباط منابع با درس‌ها
-- افزودن یادداشت
-- جایگزینی یا حذف منابع
-
-نوع فایل قابل استفاده و نحوه نمایش آن می‌تواند به پلتفرم و فایل بستگی داشته باشد.
+- استفاده از درس‌ها و مباحث ثبت‌شده
+- در نظر گرفتن اولویت‌ها و محدودیت‌های زمانی
+- توجه به ظرفیت مطالعه و ترجیحات برنامه‌ریزی
+- بررسی برنامه پیشنهادی پیش از اعمال نهایی
 
 </details>
 
 <details>
-<summary><strong>📈 عملکرد و تاریخچه</strong></summary>
+<summary><strong>🗓️ برنامه هفتگی — مرکز مدیریت برنامه</strong></summary>
 
-- مرور سوابق مطالعه
-- مشاهده جلسات تمرکز ثبت‌شده
-- ثبت فعالیت مطالعه
-- پیگیری روند مطالعه و تکمیل مباحث
+برنامه هفتگی محل اصلی مشاهده و مدیریت زمان‌بندی مطالعه است.
+
+- مشاهده بلوک‌های مطالعه در روزهای هفته
+- افزودن بلوک جدید و ویرایش عنوان، درس، مبحث یا زمان
+- ثبت انجام‌شدن بلوک مطالعه
+- مدیریت برنامه در یک نمای یکپارچه، بدون نیاز به بخش جداگانه تقویم یا برنامه‌ریز دستی
 
 </details>
 
 <details>
-<summary><strong>🎨 تنظیمات و شخصی‌سازی</strong></summary>
+<summary><strong>⏱️ تایمر تمرکز — مطالعه و استراحت زمان‌بندی‌شده</strong></summary>
+
+تایمر تمرکز برای اجرای جلسه‌های مطالعه و استراحت استفاده می‌شود.
+
+- الگوی پیش‌فرض ۲۵ دقیقه مطالعه و ۵ دقیقه استراحت
+- اجرای جلسه تمرکز و مشاهده زمان باقی‌مانده
+- اتصال جلسه به بلوک همان روز در برنامه هفتگی، در صورت پشتیبانی نسخه
+- ثبت زمان و نتیجه جلسه در سوابق عملکرد مطالعه
+
+</details>
+
+<details>
+<summary><strong>📈 ثبت عملکرد مطالعه — مرور فعالیت‌ها</strong></summary>
+
+در این بخش می‌توانید فعالیت‌های ثبت‌شده را مرور و روند مطالعه را پیگیری کنید.
+
+- مشاهده سوابق و جلسات مطالعه
+- بررسی فعالیت‌های انجام‌شده
+- پیگیری روند مطالعه در بازه‌های زمانی
+- استفاده از سوابق برای ارزیابی وضعیت برنامه
+
+</details>
+
+<details>
+<summary><strong>🎨 تنظیمات — شخصی‌سازی و مدیریت برنامه</strong></summary>
+
+تنظیمات برای هماهنگ‌کردن محیط برنامه با ترجیحات شما و مدیریت داده‌ها در نظر گرفته شده است.
 
 - انتخاب حالت روشن یا تاریک
-- تنظیم ظاهر و رنگ‌ها
+- تنظیم ظاهر و رنگ‌بندی
 - تغییر اندازه فونت
 - مدیریت داده‌های برنامه
 - تهیه و بازیابی نسخه پشتیبان
-- بررسی اتصال هوش مصنوعی
+- بررسی وضعیت اتصال هوش مصنوعی، در نسخه‌های پشتیبانی‌شده
 
 </details>
 
-## 🌐 پلتفرم‌ها
+## 🌐 پلتفرم‌ها و تفاوت امکانات
 
 </div>
 
@@ -179,9 +169,15 @@
 
 | پلتفرم | توضیحات |
 |:---:|---|
-| 🌐 **Web** | دسترسی از طریق مرورگر |
-| 🖥️ **Windows** | اپ دسکتاپ مبتنی بر Tauri و WebView2 |
-| 📱 **Android** | نسخه موبایل StudyOS |
+| 🌐 **Web** | نسخه تحت وب با دسترسی از طریق مرورگر و امکانات ارائه‌شده در نسخه وب |
+| 🖥️ **Windows** | برنامه دسکتاپ مبتنی بر Tauri و WebView2؛ ارائه فایل نصب Setup و نسخه Portable |
+| 📱 **Android** | نسخه موبایل StudyOS با فایل APK |
+
+</div>
+
+<div dir="rtl" align="right">
+
+**توجه:** فضای مطالعه، مدیریت منابع و PDF Reader در نسخه‌های اندروید و ویندوز 11.42 ارائه نشده‌اند. برای اطلاع از امکانات فعال هر نسخه، توضیحات همان انتشار را بررسی کنید.
 
 </div>
 
@@ -192,7 +188,7 @@
 <a href="https://studyosplanner.pages.dev/"><img src="https://img.shields.io/badge/OPEN%20STUDYOS-WEB-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open StudyOS Web"/></a>
 <a href="https://github.com/younesyg/StudyOS/releases"><img src="https://img.shields.io/badge/DOWNLOAD-APP%20RELEASES-111827?style=for-the-badge&logo=github&logoColor=white" alt="Download StudyOS Releases"/></a>
 
-<sub>نسخه وب را اجرا کنید یا نسخه دسکتاپ و موبایل را از بخش انتشار دریافت کنید.</sub>
+<sub>نسخه وب را اجرا کنید یا نسخه ویندوز و اندروید را از بخش انتشار دریافت کنید.</sub>
 
 </div>
 
@@ -200,7 +196,7 @@
 
 - [نسخه وب — Cloudflare Pages](https://studyosplanner.pages.dev/)
 - [نسخه وب — Vercel](https://studyosplanner.vercel.app/)
-- [نسخه‌های ویندوز و اندروید](https://github.com/younesyg/StudyOS/releases)
+- [انتشارها و دانلود نسخه‌های ویندوز و اندروید](https://github.com/younesyg/StudyOS/releases)
 
 ## 🛠️ فناوری‌ها
 
@@ -262,38 +258,46 @@
 
 ### Plan smarter. Study with purpose. Track your progress.
 
-StudyOS is an integrated study workspace for organizing courses and topics, planning study sessions, focusing with a timer, managing learning resources, and tracking progress—with AI assistance when needed.
+StudyOS is an integrated study management system for organizing courses and topics, planning weekly study sessions, focusing with a timer, recording study activity, and reviewing progress.
 
-## Features
+## Main Features
 
 | Feature | Description |
 |---|---|
-| 📊 **Dashboard** | Study overview, daily plan, progress, recent activity, and upcoming exams |
-| 🤖 **Smart Manager** | AI chat, voice input, and creating or refining study plans |
-| 📚 **Courses & Topics** | Organize courses, topics, exam dates, and completion progress |
-| ⚙️ **Automatic Planning** | Generate a study plan from your courses, topics, and preferences |
-| 🗓️ **Weekly Schedule** | View and edit study blocks, add blocks, and mark study as completed |
-| ⏱️ **Focus Timer** | Study and break sessions linked to courses or topics |
-| 📁 **Study Space** | Organize study resources |
-| 📈 **Performance & History** | Review recorded study activity |
-| 🎨 **Personalization** | Customize app appearance and preferences |
+| 📊 **Dashboard** | Study hours, daily plan, progress, recent activity, upcoming exams, and quick access |
+| 🤖 **AI Channel** | Natural-language chat and requests to create or refine study plans using StudyOS data |
+| 📚 **Courses & Topics** | Manage courses, topics, estimated study time, exam dates, and completion status |
+| ⚙️ **Automatic Planner** | Build a study plan using registered courses, topics, priorities, and constraints |
+| 🗓️ **Weekly Schedule** | Manage weekly study blocks, add or edit blocks, and mark study as completed |
+| ⏱️ **Focus Timer** | Focus and break sessions with a default 25/5-minute cycle |
+| 📈 **Study Performance** | Review recorded study activity and focus sessions |
+| 🎨 **Settings** | Customize appearance and manage app data |
 
-## AI-assisted planning
+## Section Guide
 
-Use the Smart Manager to describe your goals, schedule, and preferences. Review AI-generated plans as drafts, refine them, and approve changes before applying them.
+- **Dashboard:** A quick overview of study hours, today's plan, progress, recent days, upcoming exams, and unfinished items.
+- **AI Channel:** Describe what you need in natural language and ask the AI to create or refine a study plan. Review suggestions before applying changes.
+- **Courses & Topics:** Set up the courses and topics that form the basis of your study plan.
+- **Automatic Planner:** Generate a proposed plan using your registered study data, priorities, available capacity, and constraints.
+- **Weekly Schedule:** The central place to view and manage weekly study blocks. Add, edit, and mark blocks as completed.
+- **Focus Timer:** Run focus and break sessions. The default cycle is 25 minutes of focus and 5 minutes of rest.
+- **Study Performance:** Review recorded study sessions and activity.
+- **Settings:** Adjust theme, colors, font size, and app data options.
 
 ## Platforms
 
 | Platform | Details |
 |:---:|---|
 | 🌐 Web | Browser-based StudyOS |
-| 🖥️ Windows | Desktop app using <code>Tauri + WebView2</code> |
-| 📱 Android | Mobile app |
+| 🖥️ Windows | Tauri + WebView2 desktop app; Setup installer and Portable edition |
+| 📱 Android | Android APK |
+
+**Platform note:** Study Space, resource management, and the PDF Reader are not included in the Windows and Android editions of version 11.42. Feature availability may differ between platforms.
 
 ## Get Started
 
-- [Open the Web App](https://studyosplanner.pages.dev/)
-- [Alternative Web App (Vercel)](https://studyosplanner.vercel.app/)
+- [Open the Web App — Cloudflare Pages](https://studyosplanner.pages.dev/)
+- [Alternative Web App — Vercel](https://studyosplanner.vercel.app/)
 - [Windows & Android Releases](https://github.com/younesyg/StudyOS/releases)
 
 ## Developer & Feedback
@@ -314,7 +318,7 @@ Use the Smart Manager to describe your goals, schedule, and preferences. Review 
 
 ---
 
-<sub>StudyOS · Version 11.37</sub>
+<sub>StudyOS · Version 11.42</sub>
 
 **Plan your time. Focus on what matters.**
 
